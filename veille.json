@@ -1,206 +1,206 @@
 {
-  "generated": "2026-12-03T04:52:34.486Z",
-  "dateLabel": "jeudi 3 décembre 2026",
+  "generated": "2026-12-04T05:52:43.364Z",
+  "dateLabel": "vendredi 4 décembre 2026",
   "demo": false,
   "categories": {
     "sciences": [
       {
-        "title": "L’IA a cessé d’être un outil de laboratoire pour devenir le moteur de la découverte - Enerzine",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVXFEb0p4d29zdmR6SDJyUFhQVGNXMjR0U2djb0R5QWc5MGlodEIzZ2xiSk9xeVI1cHc4TXJnQXdKdURDbk9HNUZJREN3d214cnUzRVhCZnpCZnNUUXJ6a0FoM0Q5ZTJMRzRIclBUek1BZ19Hb3dxS3NEVnQ1ZXVIUkozMU1CNWpfOGFGSkg4aHpXbjlvNnFZZHNSSjF3YnJxVXJZUHRfX2FzbVJJVVpBY3NzcHh4NFdkdDRfTFdB?oc=5",
-        "summary": "L’IA a cessé d’être un outil de laboratoire pour devenir le moteur de la découverte Enerzine",
-        "date": "Thu, 03 Dec 2026 04:10:00 GMT",
-        "source": "news.google.com",
-        "ts": 1796271000000
-      },
-      {
-        "title": "En 2020, des chercheurs cachent une expérience scientifique dans un jeu vidéo : six ans plus tard, ils identifient des bactéries liées aux inflammations de l’intestin !",
-        "url": "https://www.futura-sciences.com/sante/actualites/microbiotes-2020-chercheurs-cachent-experience-scientifique-jeu-video-six-ans-plus-tard-ils-identifient-bacteries-liees-inflammations-intestin-139821/#xtor%3DRSS-8",
-        "summary": "Et si votre prochaine partie de jeu vidéo contribuait à faire avancer la médecine ? En 2020, des chercheurs ont glissé une expérience scientifique dans Borderlands 3, transformant des milliers de gamers en auxiliaires de recherche. Six ans plus tard, leurs contributions portent leurs fruits :...",
-        "date": "Thu, 03 Dec 2026 05:08:08 +0100",
-        "source": "futura-sciences.com",
-        "ts": 1796270888000
-      },
-      {
-        "title": "Ils veulent construire des flottes de satellites avec du bois : quatre échantillons viennent de quitter la Terre pour un test décisif",
-        "url": "https://www.futura-sciences.com/sciences/actualites/astronautique-ils-veulent-construire-flottes-satellites-bois-quatre-echantillons-viennent-quitter-terre-test-decisif-139815/#xtor%3DRSS-8",
-        "summary": "Léger, naturel, mais osera-t-on vraiment l'utiliser pour fabriquer des satellites ? Alors que l'aluminium de ces engins pollue l'atmosphère en se désintégrant, une expérience inédite met à l'épreuve un matériau que l'on n'imaginait pas voir un jour en orbite.",
-        "date": "Wed, 02 Dec 2026 21:23:58 +0100",
-        "source": "futura-sciences.com",
-        "ts": 1796243038000
-      },
-      {
-        "title": "Des chercheurs soumettent des nanoparticules d’or à des impulsions électriques : la matière commence à « apprendre »",
-        "url": "https://www.futura-sciences.com/tech/actualites/technologie-chercheurs-soumettent-nanoparticules-or-impulsions-electriques-matiere-commence-apprendre-139802/#xtor%3DRSS-8",
-        "summary": "Le cerveau humain reste le meilleur modèle pour concevoir des ordinateurs plus économes en énergie. Des chercheurs viennent de franchir une nouvelle étape dans cette direction en développant un matériau synthétique capable de reproduire certaines propriétés du tissu cérébral. Une découverte qui...",
-        "date": "Wed, 02 Dec 2026 20:07:29 +0100",
-        "source": "futura-sciences.com",
-        "ts": 1796238449000
-      },
-      {
-        "title": "Cancer du sein : le gouvernement appelé à reconnaître son origine professionnelle aujourd’hui « invisibilisée »",
-        "url": "https://www.lemonde.fr/planete/article/2026/12/02/cancer-du-sein-le-gouvernement-appele-a-reconnaitre-son-origine-professionnelle-aujourd-hui-invisibilisee_6817587_3244.html",
-        "summary": "L’Assemblée nationale vote, jeudi, sur une proposition de résolution invitant le gouvernement à reconnaître le cancer du sein comme maladie professionnelle. Travail de nuit, rayonnements ionisants, produits chimiques : les femmes sont exposées à des facteurs de risque sans en être informées.",
-        "date": "Wed, 02 Dec 2026 18:00:02 +0100",
+        "title": "Comment la fonte de la banquise arctique affecte les rendements de blé en Europe",
+        "url": "https://www.lemonde.fr/sciences/article/2026/12/04/comment-la-fonte-de-la-banquise-arctique-affecte-les-rendements-de-ble-en-europe_6818183_1650684.html",
+        "summary": "Une étude révèle comment le recul de la glace de mer de Barents à la fin de l’hiver est associé à une hausse très nette des récoltes de blé en Europe de l’Est, mais à leur légère baisse en Europe de l’Ouest.",
+        "date": "Fri, 04 Dec 2026 06:00:20 +0100",
         "source": "lemonde.fr",
-        "ts": 1796230802000
+        "ts": 1796360420000
       },
       {
-        "title": "Sans aucune drogue, des volontaires ont vécu un état proche des psychédéliques en respirant : leurs IRM révèlent un phénomène étonnant",
-        "url": "https://www.futura-sciences.com/sante/actualites/cerveau-aucune-drogue-volontaires-ont-vecu-etat-proche-psychedeliques-respirant-leurs-irm-revelent-phenomene-etonnant-k8p9-139792/#xtor%3DRSS-8",
-        "summary": "Une simple séance de respiration intense peut faire chuter le flux sanguin cérébral de 45 %. Ce chiffre, publié en octobre 2026 par des chercheurs allemands, a de quoi surprendre. Et si l'hyperventilation était une clé d'accès vers des états de conscience similaires aux psychédéliques, sans...",
-        "date": "Wed, 02 Dec 2026 18:00:00 +0100",
+        "title": "Acide hyaluronique : cet ingrédient star des crèmes aurait un effet inattendu quand on le boit",
+        "url": "https://www.futura-sciences.com/sante/actualites/beaute-acide-hyaluronique-cet-ingredient-star-cremes-aurait-effet-inattendu-on-boit-139743/#xtor%3DRSS-8",
+        "summary": "De nombreuses marques de cosmétiques intègrent cet ingrédient dans leurs soins pour le visage. Mais ses bienfaits ne s’arrêteraient pas à la peau. Son potentiel pour améliorer la santé a été démontré dans une étude récente, à condition qu’il soit ingéré quotidiennement.",
+        "date": "Fri, 04 Dec 2026 05:32:17 +0100",
         "source": "futura-sciences.com",
-        "ts": 1796230800000
+        "ts": 1796358737000
+      },
+      {
+        "title": "Bristol Myers Squibb inaugure à San Diego un nouveau centre scientifique de référence - Zonebourse Suisse",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUHZVdmlyYzA5VXVGdlEwNGZRWGxfX3ZmbEpVb0hIcFJmcUQzU2xwSlpXNmNNNDRSZXRMYjlUb0t5VzNseGF1QTFSbTZXTll0X3FKTXhPMk5FRU5keUs4YkIzVm9hR2poeE5aTDFYUFh3MHBiT3NDYlhnc3N4ZWU2RU4wMFVNblM4V1ljR1pTOFJ3YndSQ3hFZ1BiYXFvNkhTNW9CM2drOUNFTFlHdWtFMjM4bWUwUHA5MGxrelEwNEtrWUxpTFJGVTg2Yjd5aS1kVWhSbXBTUkNJY0lYd1E?oc=5",
+        "summary": "Bristol Myers Squibb inaugure à San Diego un nouveau centre scientifique de référence Zonebourse Suisse",
+        "date": "Fri, 04 Dec 2026 02:35:27 GMT",
+        "source": "news.google.com",
+        "ts": 1796351727000
+      },
+      {
+        "title": "Nous cherchons comment construire des habitats sur la Lune, mais celle-ci pourrait déjà disposer d’immenses abris naturels",
+        "url": "https://www.futura-sciences.com/sciences/actualites/lune-nous-cherchons-construire-habitats-lune-mais-celle-ci-pourrait-deja-disposer-immenses-abris-naturels-139866/#xtor%3DRSS-8",
+        "summary": "Et si les futurs astronautes pouvaient trouver refuge sous la surface de la Lune ? Une nouvelle étude suggère que le sous-sol lunaire pourrait abriter de vastes cavités souterraines, potentiels abris naturels contre les conditions extrêmes de l'environnement lunaire.",
+        "date": "Thu, 03 Dec 2026 21:18:47 +0100",
+        "source": "futura-sciences.com",
+        "ts": 1796329127000
+      },
+      {
+        "title": "Sommes-nous seuls dans l'Univers ? La Nasa veut masquer les étoiles pour photographier des jumelles de la Terre",
+        "url": "https://www.futura-sciences.com/sciences/actualites/astronomie-sommes-nous-seuls-univers-nasa-veut-masquer-etoiles-photographier-jumelles-terre-139811/#xtor%3DRSS-8",
+        "summary": "Sommes-nous seuls dans l'Univers ? Pour tenter de répondre à cette question vertigineuse, la Nasa prépare le Habitable Worlds Observatory, un télescope spatial géant capable d'observer directement des exoplanètes semblables à la Terre et de rechercher des traces de vie dans leur atmosphère....",
+        "date": "Thu, 03 Dec 2026 20:02:56 +0100",
+        "source": "futura-sciences.com",
+        "ts": 1796324576000
+      },
+      {
+        "title": "Grâce à la sonde Gaia, notre propre galaxie comme vous ne l’avez jamais vue",
+        "url": "https://www.lemonde.fr/sciences/article/2026/12/03/grace-a-la-sonde-gaia-notre-propre-galaxie-comme-vous-ne-l-avez-jamais-vue_6817923_1650684.html",
+        "summary": "La mission européenne a publié mercredi la première moitié de ses plus de dix ans d’observation de la Voie lactée. Sa carte compte désormais 2,8 milliards d’étoiles et d’autres corps.",
+        "date": "Thu, 03 Dec 2026 18:00:07 +0100",
+        "source": "lemonde.fr",
+        "ts": 1796317207000
       }
     ],
     "tech": [
       {
-        "title": "Le Vietnam et la Russie renforcent leur coopération dans les sciences et les technologies - Vietnam+ (VietnamPlus)",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMWhteDdWSzlranRxU21MT09hTl9TaXl5S0VaU083TXQ2dkY3cGtCR3ZOZE9abzFUOWVKSVl3cDVpV1RuSXJhZ1FSc3dINURLYW56OEloOXN0NFljT1dMbkdYd29JZ2VodFQ1bk1iYzN5dWNNRDNUSE1ZNk83ekJUaFRhYm9zTW0yRWw3WGpjZC1EX1pzdnFhcUp3OXNSNldWcHRlQWhKQmkyMW0zc1hsbGVnNHhKS1ctZ2toOHdERlUtdUVOT0dHNnZB?oc=5",
-        "summary": "Le Vietnam et la Russie renforcent leur coopération dans les sciences et les technologies Vietnam+ (VietnamPlus)",
-        "date": "Thu, 03 Dec 2026 01:26:08 GMT",
-        "source": "news.google.com",
-        "ts": 1796261168000
-      },
-      {
-        "title": "Brune Failliot (Fred) : «L’innovation doit être au service d’un propos de marque» - Stratégies",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVDZrTEtHMG5tWV9LQmlTMzFoUDRoRy1yNmliMkIwNkV3MjdycE81T1hLUElENmVvZVFrSmJhZlNsak80Y29aMS1rQWxlYWpSYUdaRmh3TDZtZFBGdjYyRHk0VV9HZFZBNXNnVHJrSDJKTHByNUpLd0trckowdDk2U0lYLUVYRW8zVlBDVzlmYU1yM1VoWVdNQm1NaHRmeVF6MjRGczRnaHFiWUpYOEdlczVZbXZqOWxPdENGTDhhWmI1M0F2U3k0TFhVeW1xTFU?oc=5",
-        "summary": "Brune Failliot (Fred) : «L’innovation doit être au service d’un propos de marque» Stratégies",
-        "date": "Wed, 02 Dec 2026 23:03:39 GMT",
-        "source": "news.google.com",
-        "ts": 1796252619000
-      },
-      {
-        "title": "Bon plan : L'ampoule / luminaire connecté Philips Hue Bloom \"5 étoiles\" à 76,12 € (-11%)",
-        "url": "https://www.lesnumeriques.com/ampoules-luminaires-connectes/bon-plan-l-ampoule-luminaire-connecte-philips-hue-bloom-5-etoiles-a-76-12-11-n269156.html",
-        "summary": "Notée 5 étoiles à ce jour par notre rédaction, la lampe Philips Hue Bloom diffuse une lumière soignée en blanc froid et propose une application riche pour créer des ambiances. Son prix descend à 76,12 € chez Amazon, soit une baisse d'environ 11 % qui permet d'économiser 9,02 €.",
-        "date": "2026-12-03T00:00:49+01:00",
+        "title": "LG chercherait à céder sa division TV au chinois BOE : un scénario à la Sony et Panasonic en vue ?",
+        "url": "https://www.lesnumeriques.com/tv-televiseur/lg-chercherait-a-ceder-sa-division-tv-au-chinois-boe-un-scenario-a-la-sony-et-panasonic-en-vue-n269203.html",
+        "summary": "Selon le quotidien économique coréen Money Today, LG Electronics négocierait avec le chinois BOE la création d'une coentreprise pour ses téléviseurs LCD d'entrée et de milieu de gamme. LG semble emprunter le chemin ouvert par Sony avec TCL en début d’année.",
+        "date": "2026-12-04T06:30:00+01:00",
         "source": "lesnumeriques.com",
-        "ts": 1796252449000
+        "ts": 1796362200000
       },
       {
-        "title": "Bon plan : La barre de son Sennheiser Ambeo Soundbar Mini à 449,00 € (-33%)",
-        "url": "https://www.lesnumeriques.com/barre-de-son/bon-plan-la-barre-de-son-sennheiser-ambeo-soundbar-mini-a-449-00-33-n269155.html",
-        "summary": "La Sennheiser Ambeo Soundbar Mini passe à 449,00 € chez Fnac.com, Boulanger.com, Darty.com, Son-Video.com et Cdiscount Marketplace, soit une baisse d'environ 33 % et 219,56 € d'économie. Efficace pour élargir la scène sonore tout en restant compacte, elle affiche une note actuelle de 4,5/5 dans nos…",
-        "date": "2026-12-03T00:00:18+01:00",
-        "source": "lesnumeriques.com",
-        "ts": 1796252418000
-      },
-      {
-        "title": "Super Hotte de Noël : tentez de gagner l’enceinte Bluetooth Marshall Stockwell III",
-        "url": "https://www.lesnumeriques.com/societe-numerique/super-hotte-de-noel-tentez-de-gagner-l-enceinte-bluetooth-marshall-stockwell-iii-n269151.html",
-        "summary": "Notre Super Hotte de Noël continue de faire le plein de cadeaux ! Aujourd’hui, Les Numériques met la musique à l’honneur en vous proposant de remporter la Marshall Stockwell III, une enceinte Bluetooth semi-nomade au look iconique et à l’endurance hors norme.",
-        "date": "2026-12-03T00:00:00+01:00",
-        "source": "lesnumeriques.com",
-        "ts": 1796252400000
-      },
-      {
-        "title": "Benjamin Payen (Devialet) : «Faire ressentir la technologie avant de l’expliquer» - Stratégies",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeWxHbmNQWmpkaXZ5OWNqSGxzdGVhX1c2V2toVEMwQ1E4Tm95YnNqcjlSWHdSQ1F4VHZEM1I5dXYwQm9Rc2tKSV9fRWE3djBjWmJ0LTU4bVNuUy16TlpfUlBiMzYwdlVoRmw0QktoUjh1cmFUM3Y2Z0dyWGRhbFRoaVBua2ktSmI0VFdvN1AzMEZVcVBtUFhuMnZSbWZMWm9pZ0xLejNjaTZ3WTNXdTY1aVhHOGtkal94d0gyaFh2OXhwUDB1WFd4Z3I0dldPclR5?oc=5",
-        "summary": "Benjamin Payen (Devialet) : «Faire ressentir la technologie avant de l’expliquer» Stratégies",
-        "date": "Wed, 02 Dec 2026 22:30:00 GMT",
+        "title": "Les technologies numériques stimulent l'innovation dans la logistique et la livraison du dernier kilomètre. - Vietnam.vn",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNamhoZWRMLUl5XzRtUzVaczhYd1dhbWthZDVlR1ItSWhLblJINUhzem9mdC05azZOOXRmWHp1SmVFRnUzLUQ0QnQ5cVJPOGw5TGx1UWxQWmVqczRlTEFoQS1WcnBkRXp6a1ZRSmp5T3pjdnRDUmhYOTllWEhmTjlMblhjRG1PZDFZRFZPbjJqWG4xSFItbmdZQUZJaTJLRG1n?oc=5",
+        "summary": "Les technologies numériques stimulent l'innovation dans la logistique et la livraison du dernier kilomètre. Vietnam.vn",
+        "date": "Fri, 04 Dec 2026 05:06:02 GMT",
         "source": "news.google.com",
-        "ts": 1796250600000
+        "ts": 1796360762000
+      },
+      {
+        "title": "Bon plan : Le robot-pâtissier KitchenAid Artisan 5KSM125 Gris argent \"5 étoiles\" à 426,97 € (-10%)",
+        "url": "https://www.lesnumeriques.com/robot-patissier/bon-plan-le-robot-patissier-kitchenaid-artisan-5ksm125-gris-argent-5-etoiles-a-426-97-10-n269205.html",
+        "summary": "Le robot pâtissier KitchenAid Artisan 5KSM125 passe à 426,97 € chez Nature & Découvertes, soit une baisse d'environ 10 %. Doté d'un moteur puissant et d'un corps très stable à l'usage, il affiche une note actuelle de 5/5 dans nos tests.",
+        "date": "2026-12-04T03:38:16+01:00",
+        "source": "lesnumeriques.com",
+        "ts": 1796351896000
+      },
+      {
+        "title": "Cinq ans de France 2030. - elysee.fr",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBvY1F4Mnc4MHV2UTBNVDNZbld2Q2Y0VVp6WThwcXk3OG9Gcy1Hdm9JeDVLalBiOWFwYzItRGNXaF9xcHI5OFZGeVFieC0xeFhpNXhqSU5vQl9CVjhXV3ZPX0tEMXlQVFc4MzZxVklCTi1XV20tT1FRMmJMSEk?oc=5",
+        "summary": "Cinq ans de France 2030. elysee.fr",
+        "date": "Thu, 03 Dec 2026 23:21:57 GMT",
+        "source": "news.google.com",
+        "ts": 1796340117000
+      },
+      {
+        "title": "Bon plan : Le smartphone Apple iPhone 17 Pro 256 Go \"5 étoiles\" à 1 084,98 €",
+        "url": "https://www.lesnumeriques.com/telephone-portable/bon-plan-le-smartphone-apple-iphone-17-pro-256-go-5-etoiles-a-1-084-98-n269204.html",
+        "summary": "L'Apple iPhone 17 Pro passe à 1 084,98 € chez Cdiscount, soit une baisse d'environ 6 % qui permet d'économiser 66,47 €. Doté d'un design renouvelé, d'une très bonne autonomie et d'un volet photo réussi, il affiche une note actuelle de 5/5 dans nos tests.",
+        "date": "2026-12-04T00:00:40+01:00",
+        "source": "lesnumeriques.com",
+        "ts": 1796338840000
+      },
+      {
+        "title": "Super Hotte de Noël #04 : tentez de gagner un pack gaming complet Logitech G (souris, clavier et casque)",
+        "url": "https://www.lesnumeriques.com/societe-numerique/super-hotte-de-noel-04-tentez-de-gagner-un-pack-gaming-complet-logitech-g-souris-clavier-et-casque-n269194.html",
+        "summary": "Notre Super Hotte de Noël s’adresse aujourd’hui aux joueurs ! Les Numériques met en jeu un pack gaming complet Logitech G composé de trois périphériques sans fil : la souris Logitech G305 X Superlight, le clavier mécanique Logitech G316 X 75 et le casque Logitech G325 Lightspeed. De quoi renouveler…",
+        "date": "2026-12-04T00:00:00+01:00",
+        "source": "lesnumeriques.com",
+        "ts": 1796338800000
       }
     ],
     "politique": [
       {
-        "title": "En Bolivie, Juan José Zuñiga, meneur du coup d’Etat raté de 2024, condamné à quinze ans de prison",
-        "url": "https://www.lemonde.fr/international/article/2026/12/03/en-bolivie-juan-jose-zuniga-meneur-du-coup-d-etat-rate-de-2024-condamne-a-quinze-ans-de-prison_6817814_3210.html",
-        "summary": "A l’issue du verdict, prononcé mercredi, l’ancien général a répété qu’il n’avait jamais eu l’intention de renverser le pouvoir, le 26 juin 2024, mais qu’il s’agissait d’une mise en scène fomentée avec le président de l’époque et visant à redorer son image.",
-        "date": "Thu, 03 Dec 2026 05:37:21 +0100",
+        "title": "Allemagne : « L’AfD expose un programme éducatif et culturel explicitement basé sur un discours nazi de 1933 »",
+        "url": "https://www.lemonde.fr/idees/article/2026/12/04/allemagne-l-afd-expose-un-programme-educatif-et-culturel-explicitement-base-sur-un-discours-nazi-de-1933_6818189_3232.html",
+        "summary": "Le philosophe Emmanuel Faye alerte, dans une tribune au « Monde », sur la politique culturelle que promeut, dans un nouveau livre, Hans-Thomas Tillschneider, tête pensante du parti d’extrême droite Alternative pour l’Allemagne, qui assimile la culture à l’affirmation de l’identité nationale.",
+        "date": "Fri, 04 Dec 2026 06:30:03 +0100",
         "source": "lemonde.fr",
-        "ts": 1796272641000
+        "ts": 1796362203000
       },
       {
-        "title": "Guerre en Ukraine : en semant la terreur dans le quartier des ambassades à Kiev, Moscou provoque les alliés de Zelensky",
-        "url": "https://www.lemonde.fr/international/article/2026/12/03/guerre-en-ukraine-en-semant-la-terreur-dans-le-quartier-des-ambassades-a-kiev-moscou-provoque-les-allies-de-zelensky_6817812_3210.html",
-        "summary": "Une frappe russe a embrasé le quartier de l’Opéra, mercredi après-midi, endommageant la représentation de l’Allemagne, la troisième touchée en quinze jours. Poutine cherche à décourager le soutien à l’Ukraine, alors que le débat monte en Europe sur son coût.",
-        "date": "Thu, 03 Dec 2026 05:30:53 +0100",
-        "source": "lemonde.fr",
-        "ts": 1796272253000
+        "title": "\"Mon plus grand regret, c'est de ne pas avoir réussi à mettre le trail au programme olympique\" : Edgar Grospiron dresse son bilan, trois mois après sa démission du Cojop",
+        "url": "https://www.franceinfo.fr/les-jeux-olympiques/alpes-francaises-2030/entretien-mon-plus-grand-regret-c-est-de-ne-pas-avoir-reussi-a-mettre-le-trail-au-programme-olympique-edgar-grospiron-dresse-son-bilan-trois-mois-apres-sa-demission-du-cojop_8313093.html#xtor=RSS-3-[lestitres]",
+        "summary": "Le champion olympique de ski de bosses 1992 revient sur ses 18 mois à la tête du Cojop, trois mois après sa démission.",
+        "date": "Fri, 04 Dec 2026 06:30:02 +0100",
+        "source": "francetvinfo.fr",
+        "ts": 1796362202000
       },
       {
-        "title": "Affaire Nvidia : Alice Huang, la maîtresse de Jensen Huang, lui a demandé de l’embaucher, révèle un député démocrate",
-        "url": "https://www.lemonde.fr/international/article/2026/12/03/affaire-nvidia-alice-huang-la-maitresse-de-jensen-huang-lui-a-demande-de-l-embaucher-revele-un-depute-democrate_6817771_3210.html",
-        "summary": "Après l’audition du patron de Nvidia, c’était au tour de Tim Teter, directeur juridique de l’entreprise, d’être entendu, mercredi, par les élus du Congrès américain. Les révélations issues de cet échange mettent dans l’embarras Jensen Huang, toujours plus embourbé dans ce scandale.",
-        "date": "Thu, 03 Dec 2026 03:59:45 +0100",
-        "source": "lemonde.fr",
-        "ts": 1796266785000
+        "title": "Deux enquêtes ouvertes concernant le député RN Sébastien Chenu, notamment pour \"détournement de fonds publics\"",
+        "url": "https://www.franceinfo.fr/politique/front-national/deux-enquetes-ouvertes-concernant-le-depute-rn-sebastien-chenu-notamment-pour-detournement-de-fonds-publics_8313609.html#xtor=RSS-3-[lestitres]",
+        "summary": "Le président du groupe du Rassemblement national à l'Assemblée \"conteste formellement toute infraction pénale\" et dénonce \"une opération politique\".",
+        "date": "Fri, 04 Dec 2026 06:28:29 +0100",
+        "source": "francetvinfo.fr",
+        "ts": 1796362109000
       },
       {
-        "title": "A bord du Mizukaze, seize écrivains français et japonais réunis pour créer un roman en commun",
-        "url": "https://www.lemonde.fr/international/article/2026/12/03/a-bord-du-mizukaze-seize-ecrivains-francais-et-japonais-reunis-pour-creer-un-roman-en-commun_6817738_3210.html",
-        "summary": "Le livre, auquel a notamment participé Hervé Le Tellier, Prix Goncourt 2020, a été élaboré lors d’un long voyage ferroviaire et devrait sortir en avril 2027.",
-        "date": "Thu, 03 Dec 2026 03:30:11 +0100",
-        "source": "lemonde.fr",
-        "ts": 1796265011000
+        "title": "\"Je n'ai fait que mon travail\" : rencontre avec Christelle, policière municipale, alors qu'un hommage national est rendu aux victimes de l'attentat de Trappes et La Verrière",
+        "url": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/temoignage-je-n-ai-fait-que-mon-travail-rencontre-avec-christelle-policiere-municipale-alors-qu-un-hommage-national-est-rendu-aux-victimes-de-l-attentat-de-trappes-et-la-verriere_8291009.html#xtor=RSS-3-[lestitres]",
+        "summary": "Alors que l'hommage national aux victimes de l'attentat d'octobre 2026 se tient vendredi aux Invalides, l'unique policière municipale de La Verrière, Christelle, revient sur son intervention le jour du drame et sur son aide portée aux victimes.",
+        "date": "Fri, 04 Dec 2026 06:23:29 +0100",
+        "source": "francetvinfo.fr",
+        "ts": 1796361809000
       },
       {
-        "title": "Aux Etats-Unis, la justice autorise finalement l’exécution de Nidal Hasan, condamné à mort pour la tuerie de Fort Hood en 2009",
-        "url": "https://www.lemonde.fr/international/article/2026/12/03/aux-etats-unis-la-justice-autorise-finalement-l-execution-de-nidal-hasan-condamne-a-mort-pour-la-tuerie-de-fort-hood-en-2009_6817706_3210.html",
-        "summary": "Une cour d’appel a estimé que le juge de première instance ayant prononcé, lundi, la suspension de l’exécution, avait commis une « erreur juridique ». La fusillade, commise sur une base militaire texane, s’était soldée par la mort de treize personnes.",
-        "date": "Thu, 03 Dec 2026 01:46:40 +0100",
-        "source": "lemonde.fr",
-        "ts": 1796258800000
+        "title": "\"Alice\" : la première réalisatrice de l'histoire ressuscitée dans une captivante fresque sur les débuts du 7e art",
+        "url": "https://www.franceinfo.fr/culture/series/alice-la-premiere-realisatrice-de-l-histoire-ressuscitee-dans-une-captivante-fresque-sur-les-debuts-du-7e-art_8311107.html#xtor=RSS-3-[lestitres]",
+        "summary": "Bérénice Bejo incarne Alice Guy dans une série qui retrace le destin hors du commun de cette pionnière du cinéma longtemps oubliée.",
+        "date": "Fri, 04 Dec 2026 06:10:02 +0100",
+        "source": "francetvinfo.fr",
+        "ts": 1796361002000
       },
       {
-        "title": "Affaire Nvidia : le ministre du commerce américain sera auditionné par le Congrès",
-        "url": "https://www.lemonde.fr/international/article/2026/12/03/affaire-nvidia-le-ministre-du-commerce-americain-sera-auditionne-par-le-congres_6817705_3210.html",
-        "summary": "Howard Lutnick a accepté de témoigner sous serment, le 17 décembre, devant le comité des affaires bancaires du Sénat, a fait savoir mercredi son ministère. Il devrait être interrogé sur son rôle dans l’acquisition de puces du géant Nvidia par la Chine.",
-        "date": "Thu, 03 Dec 2026 01:36:21 +0100",
+        "title": "Aux îles Shetland, en Ecosse, les marins déçus du Brexit dénoncent la perte de leurs zones de pêche ancestrales",
+        "url": "https://www.lemonde.fr/economie/article/2026/12/04/aux-iles-shetland-en-ecosse-les-marins-decus-du-brexit-denoncent-la-perte-de-leurs-zones-de-peche-ancestrales_6818186_3234.html",
+        "summary": "L’archipel écossais comptait sur le Brexit pour reprendre le contrôle de ses eaux. Mais dix ans plus tard, les pêcheurs shetlandais se disent envahis par les navires français, espagnols et norvégiens.",
+        "date": "Fri, 04 Dec 2026 06:00:35 +0100",
         "source": "lemonde.fr",
-        "ts": 1796258181000
+        "ts": 1796360435000
       }
     ],
     "ia": [
       {
-        "title": "IA et Noël au programme - ladepeche.fr",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1aeGJhQjMyMXkxRk5GT2h2NnBzOEZsQ21sRHpfejAyUDdjN3ZsOFdHVFhwRXVxdmp2R2laWW9nNUY5eldLUmpKeHR1SzdlZzJYN3VUenRXZjdEZmh5WVZZcDZrLTFRX2tsSEVVRm5lMmJwYU1LZnZHYm5VNzA?oc=5",
-        "summary": "IA et Noël au programme ladepeche.fr",
-        "date": "Thu, 03 Dec 2026 04:14:00 GMT",
+        "title": "À l'approche de Noël, l'inquiétude autour des peluches pour enfants dotées d'intelligence artificielle - BFM",
+        "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPSHhFZXZGeGRDYk1lU3I3NWZvWWJJS3FndHBleENBR1FlR3lkNnBIQWFQRkg5Y3JQS3BwdFZ3VXFsek9ucGp3MHdCb2pRZUt4MDZYTDVTSVRUeU1fNVpKcGRkVnVBVmJXS19uNE1fYXV4Tll5dWZkTjRHU2JxTmZYX0lKTnJfRm80QnVkb09vR0VOTVcweFloRHZGQXgxSURKWGtxbjAtUkpoQm5JUjRqWHdYZHFUR09KLW5NRjdZXzRCQ3d0SEVwTkk0c1p5NGpERmRfd3d1Z2dUTTZBNnJyQU5xSmJIdnpyNDBrUW9nWmRfVW5CUUQybTdjdkh4dlBGT3JjSWpMVHFXa3Na?oc=5",
+        "summary": "À l'approche de Noël, l'inquiétude autour des peluches pour enfants dotées d'intelligence artificielle BFM",
+        "date": "Fri, 04 Dec 2026 05:48:06 GMT",
         "source": "news.google.com",
-        "ts": 1796271240000
+        "ts": 1796363286000
       },
       {
-        "title": "L’IA a cessé d’être un outil de laboratoire pour devenir le moteur de la découverte - Enerzine",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVXFEb0p4d29zdmR6SDJyUFhQVGNXMjR0U2djb0R5QWc5MGlodEIzZ2xiSk9xeVI1cHc4TXJnQXdKdURDbk9HNUZJREN3d214cnUzRVhCZnpCZnNUUXJ6a0FoM0Q5ZTJMRzRIclBUek1BZ19Hb3dxS3NEVnQ1ZXVIUkozMU1CNWpfOGFGSkg4aHpXbjlvNnFZZHNSSjF3YnJxVXJZUHRfX2FzbVJJVVpBY3NzcHh4NFdkdDRfTFdB?oc=5",
-        "summary": "L’IA a cessé d’être un outil de laboratoire pour devenir le moteur de la découverte Enerzine",
-        "date": "Thu, 03 Dec 2026 04:10:00 GMT",
+        "title": "Des soubresauts de l’IA aux inquiétudes sur les cryptomonnaies - Zonebourse Suisse",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbnd5OV9RaWNDVlQwY3Zia3Z5Yk5WRFByVk1vQWwtamhYak11N1VlRVRzNnptWTJmbGVvVlJoN3VwbVBPN3daU0h1SFVKNHdHRXVBN3B0SkdGak5VQmkwV1N4R1pfbEkxNU1LZWNOTGFRbkVxYkRjanBneGhNd3pMTUU2UVYyeFVkZXRIYzVvNld0R1E3Nmc3a2VlWi1vYnZ2NEF1MmZUY1M5dGhqY0lVcjJwU1dEU283Q01oTExyZGY?oc=5",
+        "summary": "Des soubresauts de l’IA aux inquiétudes sur les cryptomonnaies Zonebourse Suisse",
+        "date": "Fri, 04 Dec 2026 05:35:51 GMT",
         "source": "news.google.com",
-        "ts": 1796271000000
+        "ts": 1796362551000
       },
       {
-        "title": "La mairie passe à l’ère de l’intelligence artificielle - Midi Libre",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSGFNUmZ4WnNwcDFTMEZmankwRXB6SUZjaFllWGtxUk44X1JaSUQ2M2RCR28xTThsVFJHZWNZSzVDY0QxX2duZkNjdExwX1ZoY2ZaTExacS1CUk96bWJSX1dZcEFHV0Y3bkJkeVdCVHRUbnRZZjQzUl9jSE9yUm9IeVZJcXNaaXFUMi1paTU4TlJuLWMxSGw1ZE9aTUhFNzk2OUxV?oc=5",
-        "summary": "La mairie passe à l’ère de l’intelligence artificielle Midi Libre",
-        "date": "Thu, 03 Dec 2026 04:06:00 GMT",
+        "title": "POINT MATINAL EUROPE — De la fébrilité autour de l’intelligence artificielle (IA) aux inquiétudes sur les cryptomonnaies - Zonebourse Suisse",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQcGpxcEtaNFYxVWZBMnJXVFNQdFZrVGgwY0hJUUxTV0Vrc1ljcHZyYkNhTGsyU1l1eG9RNEtaeTZLb3p0dkpxVU83dHg0bi1PU3RraEd3azFpNjRkMXY5UVFFMlpxOWNsc2FVWl9fVWJSRVVTOGo5UVZ6NmpsNUdGMUFMcTNRNkItb1dXZF93eFpPeURib0pnSWlDeEpXX0lzU3ZGbldhZnZUbTl1VkpJQUh5SmJEYmlUQ0Y4N2xXZFNrYXpoc2pyM2ZkWHpmTWM0Y3JrTnhOSFd3SkhzZ1FUcGdwUE5HNWtaOVJn?oc=5",
+        "summary": "POINT MATINAL EUROPE — De la fébrilité autour de l’intelligence artificielle (IA) aux inquiétudes sur les cryptomonnaies Zonebourse Suisse",
+        "date": "Fri, 04 Dec 2026 05:31:59 GMT",
         "source": "news.google.com",
-        "ts": 1796270760000
+        "ts": 1796362319000
       },
       {
-        "title": "Intelligence artificielle : l’Afrique et le Moyen-Orient face au défi de la création d’emplois - Africa News Agency",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMURCLURlUWQ3T0czTmUwMkdEc21UNkdsU0djVnl2WlQ5QndCdXJGZ1d4SFFIZjBTc0I1aXhnWlVHM2hJOVZXX1VBRE04R1NXM1VpUTkzMk9ZLWpKeGtvTDZiaEYtaU9TcmJNOFVtV1A5RGdLaENwd00zeFNSV2c0TXdVMUZKMTlfN1V0NXEwVW4xSkM5cHJhVkVBSG9aNHJIYUVJblc0NzhCWGtiWS1Zb2hrd3ZSdXFCYnl5RS13QQ?oc=5",
-        "summary": "Intelligence artificielle : l’Afrique et le Moyen-Orient face au défi de la création d’emplois Africa News Agency",
-        "date": "Thu, 03 Dec 2026 04:04:36 GMT",
+        "title": "77 messages à une IA et 89 jours de travail : comment Brest a été recréée dans un jeu vidéo - France 3 Régions",
+        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNTjZOWXFFbjg1bExwQ0NpSTNTODNvRlZ0b0VTLXNXRlhJZmRZRWJTM21qZkxwREZyOWVmN19ldHZOc2FVWC1EMzd1OGFyeUFSX0V3cmVGbnQzZE44Y0JGMERoenJMNm5qMC1NNDdNWmRkWlZSZlNiSWtfUmZtNEROU1pjLU1pNUU3ek9YMU9Yb3R1TU9HSmFGdTRMdUhQdjY2X3FHM3VTamlDcmQ1dHBnZElmaWhyaFFOUXEtemJGaUhjT1JEWlhzNDFWN0hBaVdRMEdDTFBYRFVnNHF4QjNyRFp1cGhLWkVCQjB3MV9SREtTUkFiNWNEMg?oc=5",
+        "summary": "77 messages à une IA et 89 jours de travail : comment Brest a été recréée dans un jeu vidéo France 3 Régions",
+        "date": "Fri, 04 Dec 2026 05:30:05 GMT",
         "source": "news.google.com",
-        "ts": 1796270676000
+        "ts": 1796362205000
       },
       {
-        "title": "Top 5 IA du 02/12/2026 - Boursorama",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcW85TnpnMHdzZXF5SklnMWZ2elA2R2tFc1VxTXRabUluYTdfcHdsbXlKOENiWUxnLUI2UnBlY2RNcmZFYVBWaHRMZDhrUFZhQ0NtbXJFVEgyZDF4YU1SWnhYel9OYVo0SjhZOE91cmlaTTdvZTZCX3lNd1pETnFvX1lyWkZvRGJydmt4QmU3UTFoR1BvZ2NKMEV6eU9rNGFockHSAacBQVVfeXFMTXUxQW1DN2RBbFdLMk81Tnh4MXJZZHR3bFVxSkJfRjdqalVtZW9mN05kbFg0NWl2dlFla09nazFNQmRESVU5U3RuTkE5bGhnQmtLbXNBR1lpeERSalJfYS1qQWx0elpjajRzMGhSakttM1RqdUtTVFVvWXJqNHZ1MjNsSzFDalFwUmhUc2pWT2JyWEV2R1U2UGZBODhBaG1vTm5uYm5FQW8?oc=5",
-        "summary": "Top 5 IA du 02/12/2026 Boursorama",
-        "date": "Thu, 03 Dec 2026 04:00:09 GMT",
+        "title": "Boisseuil : l'impact de l'IA générative sur les entreprises locales et les défis de la transformation numérique - Le Populaire du Centre",
+        "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOckRTSlRVWk9FQjIxbjZLYUg3T1Y2VDk3aXdLZjlZR3NHU2NzUHVoTkpkNTAyQkJ3NzZFSVZXeXVDMlpHY2RVTE43c3U3ZUJmVmJ3M2w5c3NRTnpScmhJcTNJbXZ5RDA4aGhjNk02eldoNzBUdXEzczJJWm0zYi1WTmNnZExXM09WLWpWVnJIcW1TZ3p6bHBscExram9ZQlZ4ajRzczhaR1N2eDJFc2xtUkwtems4THJ6SjNEWktza1BKVldMeTZqM0JpZ0lvZi1WX3VaQzhNLUl2VlBKRVdlZldXaXJUYlRRNlFoelItTXJrejJSSVFIbThLU293bU9MSllV?oc=5",
+        "summary": "Boisseuil : l'impact de l'IA générative sur les entreprises locales et les défis de la transformation numérique Le Populaire du Centre",
+        "date": "Fri, 04 Dec 2026 05:20:00 GMT",
         "source": "news.google.com",
-        "ts": 1796270409000
+        "ts": 1796361600000
       },
       {
-        "title": "IA industrielle : huit groupes européens veulent concevoir leurs propres puces - Libnanews",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVlRDR2gzZnEtTGdjanFFclMzeG1wZC1VcU4tc0NJbTEwdGVUdkdibEpIa3VWMTBkWUlFVERCVHFEams3ckJfTk1wWjJKMEdhdTlTM3RhOXY5OEgycUxpSHNMNW1wc2JCOUZ3eDRjUmJIbzk3d1pSaXM5ZS1jNG9wdGljX2xiVkpxV2o3bkpPbF9rRzgtTjRQb2VWdVBzUk5o?oc=5",
-        "summary": "IA industrielle : huit groupes européens veulent concevoir leurs propres puces Libnanews",
-        "date": "Thu, 03 Dec 2026 03:32:32 GMT",
+        "title": "Les chercheurs alertent: dans l'urgence, une IA trop sûre d’elle peut être catastrophique... voire mortelle - magazine GEO",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVTZFcENsaGVfQUlRaWZWMXdROEs0R3hJeXJQSWtsVV9lcHkxcERpZVZidjRja0I4QmlOSXhUUng1R1VFWHkzSER1TGRXSkZzS0dyeEJLazJ3NFdqZzdZWldlWkptaHFXLVN6SWFmZEc4TGx3VDZDT1BMN1p4REMwdUV3dDdjdW5aVF9aOTdaMy1QdEpDV2lydm52aGI4aVpqbDdBN1NlSzAwYkswLV9SZ1k3OG54NEdKYldLMmI3YUlDX0FjcXJUWU9SSUFySDRa?oc=5",
+        "summary": "Les chercheurs alertent: dans l'urgence, une IA trop sûre d’elle peut être catastrophique... voire mortelle magazine GEO",
+        "date": "Fri, 04 Dec 2026 05:15:00 GMT",
         "source": "news.google.com",
-        "ts": 1796268752000
+        "ts": 1796361300000
       }
     ]
   }
