@@ -1,206 +1,206 @@
 {
-  "generated": "2026-12-14T22:24:15.836Z",
-  "dateLabel": "lundi 14 décembre 2026",
+  "generated": "2026-12-16T01:04:27.326Z",
+  "dateLabel": "mercredi 16 décembre 2026",
   "demo": false,
   "categories": {
     "sciences": [
       {
-        "title": "Une loupe cosmique révèle un couple record de trous noirs géants dans l'Univers primordial !",
-        "url": "https://www.futura-sciences.com/sciences/actualites/trou-noir-loupe-cosmique-revele-couple-record-trous-noirs-geants-univers-primordial-140159/#xtor%3DRSS-8",
-        "summary": "Grâce à l’observatoire spatial de rayons X Chandra de la Nasa et à l’instrument Muse équipant le Very Large Telescope (VLT) de l'ESO, des astronomes ont confirmé l’existence de la paire de trous noirs supermassifs la plus rapprochée jamais découverte dans l’Univers jeune. Ce système nous...",
-        "date": "Mon, 14 Dec 2026 21:03:43 +0100",
+        "title": "Il y a 350 ans, à Paris, une découverte sur la lumière allait bouleverser notre compréhension de l’Univers",
+        "url": "https://www.futura-sciences.com/sciences/actualites/astronomie-il-y-350-ans-paris-decouverte-lumiere-allait-bouleverser-notre-comprehension-univers-140202/#xtor%3DRSS-8",
+        "summary": "Aujourd’hui, nous savons que la lumière se propage à près de 300 000 kilomètres par seconde dans le vide. Mais il y a 350 ans, rien ne permettait encore d’affirmer avec certitude qu’elle ne se déplaçait pas instantanément. C’est en observant une lune de Jupiter, depuis l’Observatoire de Paris,...",
+        "date": "Tue, 15 Dec 2026 21:01:03 +0100",
         "source": "futura-sciences.com",
-        "ts": 1797278623000
+        "ts": 1797364863000
       },
       {
-        "title": "Ils demandent à des agents IA de pirater un système informatique, mais leur tendent un piège avec Tetris ou Space Invaders : l’expérience prend une tournure inattendue",
-        "url": "https://www.futura-sciences.com/tech/actualites/intelligence-artificielle-tetris-hackers-cette-astuce-improbable-piege-ia-attaquent-reseaux-140176/#xtor%3DRSS-8",
-        "summary": "Pour contrer les agents IA menant des cyberattaques, des chercheurs ont créé un étonnant piège. Ils sont parvenus à détourner leur attention de leurs objectifs en les incitant à jouer à des jeux vidéo classiques des années 1980. Le piège à bots a plutôt bien fonctionné.",
-        "date": "Mon, 14 Dec 2026 20:01:09 +0100",
+        "title": "« il est possible que des cyberattaques mettent à genoux de grandes banques » : le parrain de l’IA Geoffrey Hinton lance un avertissement pour la sécurité de notre argent",
+        "url": "https://www.futura-sciences.com/tech/actualites/intelligence-artificielle-il-possible-cyberattaques-mettent-genoux-grandes-banques-parrain-ia-geoffrey-hinton-lance-avertissement-securite-notre-argent-140222/#xtor%3DRSS-8",
+        "summary": "L’intelligence artificielle pourrait-elle devenir la pire ennemie de nos banques ? Geoffrey Hinton, l’un des pionniers de cette technologie, redoute que les progrès des outils d’IA ne permettent bientôt aux cybercriminels de lancer des attaques impossibles à anticiper. Un scénario qui pourrait...",
+        "date": "Tue, 15 Dec 2026 20:03:45 +0100",
         "source": "futura-sciences.com",
-        "ts": 1797274869000
+        "ts": 1797361425000
       },
       {
-        "title": "Sa découverte a fait le tour du monde : à 29 ans, ce paléontologue de Montpellier décroche un prestigieux prix - Actu.fr",
-        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQSWZXbFd4Z2NzRFM1NXZHQzBOZlFrXzVZYVFkV1J3dzdmMTdFQkhyUUFyUDF1VFhXSDV1OHd1bU1CSklXSUM3UHl2dlhPcFlaNHFtTWhzZnZKclhnZ3NUaVItRm5BdnJ0M1gxbzRpMFN1dGlKX2ZxdThueG90d1ZkVDVTWXdOOXNnMUU3Tm9tcFEwV2dwN0RLZzNGYzdVUWdjUzhQX0oza3dzUVM4b3RQWkxpS0x2TDN5Y011blpPMXFQRWI2ell5R0pXQy1yR2xTM2UwVm5VM2lIcllNenZlQ0xRVk5PNXliSjJNV2tMNlBhTHJYWVpIbg?oc=5",
-        "summary": "Sa découverte a fait le tour du monde : à 29 ans, ce paléontologue de Montpellier décroche un prestigieux prix Actu.fr",
-        "date": "Mon, 14 Dec 2026 18:00:17 GMT",
-        "source": "news.google.com",
-        "ts": 1797271217000
-      },
-      {
-        "title": "Attention au mélange potentiellement mortel d'eau de Javel et de vinaigre blanc, alerte l'ANSES",
-        "url": "https://www.sciencesetavenir.fr/sante/produits-menagers-l-anses-alerte-sur-les-risques-d-intoxication-au-chlore-gazeux_196847?xtor=RSS-16",
-        "summary": "Présenté comme une alternative écologique aux produits ménagers classiques, le vinaigre blanc peut devenir dangereux lorsqu'il est mélangé à de l'eau de Javel. Cette réaction chimique libère du chlore gazeux, un gaz toxique à l'origine de deux décès en France en 2023, alerte l'Anses.",
-        "date": "Mon, 14 Dec 2026 17:08:56 +0000",
-        "source": "sciencesetavenir.fr",
-        "ts": 1797268136000
-      },
-      {
-        "title": "Ces chercheurs au chevet d’espèces en péril : « Aucune action de protection sérieuse n’est possible si elle ne s’appuie pas sur la science »",
-        "url": "https://www.lemonde.fr/sciences/article/2026/12/14/ces-chercheurs-au-chevet-d-especes-en-peril-aucune-action-de-protection-serieuse-n-est-possible-si-elle-ne-s-appuie-pas-sur-la-science_6821605_1650684.html",
-        "summary": "Grenouille des Pyrénées, grande mulette, vison d’Europe et mygale du Luberon : ces quatre espèces sont étudiées de près par des spécialistes qui cherchent à trouver des parades pour éviter leur disparition. Une véritable course contre la montre alors qu’a déjà débuté la sixième extinction massive d…",
-        "date": "Mon, 14 Dec 2026 18:00:17 +0100",
+        "title": "L’Agence spatiale européenne met le cap sur le vol spatial habité autonome",
+        "url": "https://www.lemonde.fr/sciences/article/2026/12/15/l-agence-spatiale-europeenne-met-le-cap-sur-le-vol-spatial-habite-autonome_6821898_1650684.html",
+        "summary": "Réunis à Rome, mardi 15 décembre, les Etats membres de l’ESA ont approuvé le lancement immédiat de travaux préparatoires pour que l’agence fasse voler elle-même ses astronautes. La décision finale interviendra à la fin de 2028.",
+        "date": "Tue, 15 Dec 2026 19:25:39 +0100",
         "source": "lemonde.fr",
-        "ts": 1797267617000
+        "ts": 1797359139000
       },
       {
-        "title": "Ce Néandertalien mort il y a 75 000 ans porte une blessure qui intrigue les archéologues : un coup de lance",
-        "url": "https://www.futura-sciences.com/planete/actualites/neandertaliens-ce-neandertalien-mort-il-y-75-000-ans-porte-blessure-intrigue-archeologues-coup-lance-k8p9-140160/#xtor%3DRSS-8",
-        "summary": "Une blessure vieille de 75 000 ans, retrouvée dans une grotte d'Irak, révèle une réalité saisissante : les Néandertaliens se tuaient peut-être entre eux à la lance. Un fragment d'omoplate percé d'un trou parfaitement rond relance le débat sur la violence interpersonnelle chez nos cousins...",
-        "date": "Mon, 14 Dec 2026 18:00:00 +0100",
+        "title": "Une scientifique du CONICET La Plata a été distinguée pour avoir découvert comment sont apparues les premières formes de vie sur Terre - Noticias Ambientales",
+        "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNV2x0bms0M2pzd3I5NHdqR2h3UWx0RTV1ek0xaG9xMF9YaWlRc0NDbG1nSkVySnpjamV0dmkwbmRqVGEtSk5RUjdwc1BiNUMzdnZmUWhtOGEyWTlsWmNQRFRTOGFzWWdldGVSSUs1enFkLVl4ejFVMmI1Ujl1QjMwVUVXa2xrYVFCY1I1MWFodmY1UnlEQ0lSMWcyUUJmZjVGOXFiRkdUbVVjSUdfbXdNOGkwZUlJZUhiVDY4SWNFNUs4cmNtckNVd1o3OXUwUFVqQUtMd3ZMTVp6UE9OOWwxWEtCNTZYVWt0ZHpfOXA2RV9LVWRRclJYZ2RzS09KVDBaMzZoUUVQdDhtQdIBjwJBVV95cUxNYmFNSFdKR3hOMGtFaEs1aFRMaS1HSlVqdHhWaVZyZzZqRmw0LU8ySi1yMkk1VzljMU85WjBaVmZBWWVKU2hDUkF4WU1qUnpGNkhTcnc5bmZydW4tTzFqX1FUTUJZbEZ1VTJhUDBlQUJrWlozWW51ZnVIdHBtdS1hRFlMeDlnQlhnVy1rUElqXzJZUDZZM09lVVR2TWFUcW1CRkJOemhhTElycGRiNnZwTEowaWNyckdhT2hoVXVfWWxaVTEtVlo2Nnl6TDhfUXpxNzdtRmszTWwxYnhPSkhrVS16ZTQzQ0VfcU9IQmFCd24zU21zVldBRGNudG50ajRhZ3p6TjB1MWtPTnM2bkI0?oc=5",
+        "summary": "Une scientifique du CONICET La Plata a été distinguée pour avoir découvert comment sont apparues les premières formes de vie sur Terre Noticias Ambientales",
+        "date": "Tue, 15 Dec 2026 17:45:27 GMT",
+        "source": "news.google.com",
+        "ts": 1797356727000
+      },
+      {
+        "title": "« De plus en plus de jeunes sont en recherche de leurs racines », selon des adhérents du centre généalogique des Côtes-d’Armor - Ouest-France",
+        "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxOUVlMVWRFcnhHYVJGY0tZOGNKcWNEc1BXd3VILVFNUkVaTmNkZHRxbXJqc1IyalJGS0FxVDZhQ3VSeHBKYk9yRFhLSzlqNThQVGUwV2gwQkdUQmxQX1Q1TThSRG1ldWJmWkhRY2pscm9OS0dWQnJrV2RsbllWMzR6T2U5RzZ5aWIwRDE0dkVRU1NfdkpKRk4zR2lSaEhzdmNwT3NnNXFNa0hON1FGaEVzZ0ItV1NCTjFRV0xwTG5kdGExc0pWdllaU2c5RXVZY3lxUjNmbWVtSW5taktCMk9SQzNDbTdPd0V3aTA2b3JPZHdERmJmTHg1V0YxZlRMUEJIN2NmWGRzOF9hWDhYRTI1OHhNZ3hqUEY3bDV1UWVfOUdUbFZUcG9LZlo4NklaUTRqNElweGZOSQ?oc=5",
+        "summary": "« De plus en plus de jeunes sont en recherche de leurs racines », selon des adhérents du centre généalogique des Côtes-d’Armor Ouest-France",
+        "date": "Tue, 15 Dec 2026 17:29:49 GMT",
+        "source": "news.google.com",
+        "ts": 1797355789000
+      },
+      {
+        "title": "AVC : on pensait la fenêtre de traitement fermée après 24 heures, un essai la repousse jusqu'à 72 heures",
+        "url": "https://www.futura-sciences.com/sante/actualites/maladies-cardiovasculaires-avc-on-pensait-fenetre-traitement-fermee-apres-24-heures-essai-repousse-jusqua-72-heures-k8p9-140166/#xtor%3DRSS-8",
+        "summary": "1,9 million de neurones perdus chaque minute sans traitement. Face à l'AVC, chaque seconde compte… mais jusqu'où peut-on repousser la limite ? Une étude publiée dans le New England Journal of Medicine bouscule les certitudes établies sur la fenêtre thérapeutique de certains accidents vasculaires...",
+        "date": "Tue, 15 Dec 2026 18:00:00 +0100",
         "source": "futura-sciences.com",
-        "ts": 1797267600000
+        "ts": 1797354000000
       }
     ],
     "tech": [
       {
-        "title": "Un fournisseur d'électricité propose aux Français de se chauffer pour 35 € par mois en échange du droit de contrôler leur pompe à chaleur à distance",
-        "url": "https://www.lesnumeriques.com/societe-numerique/un-fournisseur-d-electricite-propose-aux-francais-de-se-chauffer-pour-35-par-mois-en-echange-du-droit-de-controler-leur-pompe-a-chaleur-a-distance-n269630.html",
-        "summary": "Octopus Energy lance le Confort Pack en France, une offre qui permet de se chauffer à partir de 34,99 € par mois avec une pompe à chaleur. Mais pour proposer un prix fixe à ses clients, le fournisseur d'électricité leur demande de le laisser contrôler leur chauffage à distance.",
-        "date": "2026-12-14T21:45:00+01:00",
-        "source": "lesnumeriques.com",
-        "ts": 1797281100000
-      },
-      {
-        "title": "Bon plan : Le gonfleur de pneu Xiaomi Portable Electric Air Compressor 2 \"5 étoiles\" à 39,99 €",
-        "url": "https://www.lesnumeriques.com/gonfleur-pneu/bon-plan-le-gonfleur-de-pneu-xiaomi-portable-electric-air-compressor-2-5-etoiles-a-39-99-n269631.html",
-        "summary": "Actuellement noté 5 étoiles par notre rédaction, le Xiaomi Portable Electric Air Compressor 2 se distingue par sa simplicité d'utilisation et ses vitesses de gonflage rapides. Son prix tombe à 39,99 € chez Amazon.",
-        "date": "2026-12-14T21:40:15+01:00",
-        "source": "lesnumeriques.com",
-        "ts": 1797280815000
-      },
-      {
-        "title": "Un automobiliste parcourt 89 000 km au volant de sa Peugeot électrique mais a mis trois heures à faire 50 km dans la neige, il refuse quand même de revenir au diesel",
-        "url": "https://www.lesnumeriques.com/voiture-electrique/un-automobiliste-parcourt-89-000-km-au-volant-de-sa-peugeot-electrique-mais-a-mis-trois-heures-a-faire-50-km-dans-la-neige-il-refuse-quand-meme-de-revenir-au-diesel-n269284.html",
-        "summary": "Pierre a dépassé les 89 000 km au volant de son Peugeot e-3008 GT après avoir abandonné sa 508 diesel. Cet expert-comptable du Maine-et-Loire a pourtant bien cru tomber en panne lors d'un trajet de 50 km qui lui a pris trois heures dans la neige. Mais pas question pour lui de revenir au diesel.",
-        "date": "2026-12-14T20:15:00+01:00",
-        "source": "lesnumeriques.com",
-        "ts": 1797275700000
-      },
-      {
-        "title": "iOS 27.3 est disponible : quelles sont les nouveautés sur iPhone ?",
-        "url": "https://www.numerama.com/tech/2401449-ios-27-3-est-disponible-quelles-sont-les-nouveautes-sur-iphone.html",
-        "summary": "Sept semaines après iOS 27.2, Apple publie sa dernière grosse mise à jour de 2026 pour les iPhone. iOS 27.3 est particulièrement généreuse en nouveautés : nouvelle app Santé, reconnaissance faciale sur iPhone Duo, mode sombre adaptatif dans Safari… On vous liste tout ce qui change.",
-        "date": "Mon, 14 Dec 2026 18:19:16 +0000",
+        "title": "On a vu Avengers Doomsday : le meilleur Marvel depuis Endgame est quand même un désastre (critique sans spoilers)",
+        "url": "https://www.numerama.com/pop-culture/2402539-on-a-vu-avengers-doomsday-le-meilleur-marvel-depuis-endgame-est-quand-meme-un-desastre-critique-sans-spoilers.html",
+        "summary": "Comme le laissaient présager les bandes-annonces et les commentaires des uns et des autres, Avengers: Doomsday est un immense naufrage. Il est la preuve ultime que le Marvel Cinematic Universe n'a jamais su rebondir après Avengers: Endgame.",
+        "date": "Tue, 15 Dec 2026 23:01:00 +0000",
         "source": "numerama.com",
-        "ts": 1797272356000
+        "ts": 1797375660000
       },
       {
-        "title": "Ils doublent la mémoire d'une ancienne Nvidia RTX 2080 Super et gagnent 28 % de performances dans Resident Evil Requiem",
-        "url": "https://www.lesnumeriques.com/carte-graphique/ils-doublent-la-memoire-d-une-ancienne-nvidia-rtx-2080-super-et-gagnent-28-de-performances-dans-resident-evil-requiem-n269559.html",
-        "summary": "Des moddeurs remplacent les puces mémoire de cartes GeForce vieillissantes par des modules deux fois plus denses. Le nombre d'images par seconde peut grimper de 28 %, voire doubler, mais uniquement dans les titres qui saturaient la mémoire vidéo d'origine.",
-        "date": "2026-12-14T18:57:00+01:00",
+        "title": "Critique Avengers: Doomsday : 7 ans après Endgame, le retour des héros Marvel proche de la catastrophe industrielle",
+        "url": "https://www.lesnumeriques.com/film/avengers-doomsday-p79194/test.html",
+        "summary": "Les super-héros Marvel affrontent l'implacable Victor von Doom dans le très attendu Avengers: Doomsday. Les Numériques a pu voir le film événement du MCU en avant-première, et voici notre critique garantie sans spoilers.",
+        "date": "2026-12-16T00:01:00+01:00",
         "source": "lesnumeriques.com",
-        "ts": 1797271020000
+        "ts": 1797375660000
       },
       {
-        "title": "Martin-pêcheur, cigogne blanche… Découvrez les oiseaux qui orneront les prochains billets en euros",
-        "url": "https://www.numerama.com/politique/2401607-martin-pecheur-cigogne-blanche-decouvrez-les-oiseaux-qui-orneront-les-prochains-billets-en-euros.html",
-        "summary": "La Banque centrale européenne a annoncé ce lundi 14 décembre 2026 le choix du thème « Fleuves et oiseaux » pour les futurs billets en euros, attendus au début des années 2030.",
-        "date": "Mon, 14 Dec 2026 17:50:00 +0000",
-        "source": "numerama.com",
-        "ts": 1797270600000
+        "title": "Bon plan : Le nettoyeur de sol Roborock F25 Steam \"5 étoiles\" à 349,00 € (-15%)",
+        "url": "https://www.lesnumeriques.com/nettoyeur-sol/bon-plan-le-nettoyeur-de-sol-roborock-f25-steam-5-etoiles-a-349-00-15-n269693.html",
+        "summary": "Actuellement noté 5 étoiles par notre rédaction, le Roborock F25 Steam assure un lavage performant tout en restant facile à manœuvrer grâce à ses roues motorisées. Son prix tombe à 349,00 € chez Amazon, soit une baisse d'environ 15 % qui permet d'économiser 59,43 €.",
+        "date": "2026-12-16T00:00:55+01:00",
+        "source": "lesnumeriques.com",
+        "ts": 1797375655000
+      },
+      {
+        "title": "Bon plan : Le chargeur Anker Zolo 140 W \"5 étoiles\" à 59,99 € (-33%)",
+        "url": "https://www.lesnumeriques.com/chargeur/bon-plan-le-chargeur-anker-zolo-140-w-5-etoiles-a-59-99-33-n269692.html",
+        "summary": "Actuellement noté 5/5 par notre rédaction, le chargeur Anker Zolo 140 W permet d'alimenter tous ses appareils avec un seul bloc grâce à sa connectique complète et son écran de contrôle. Son prix descend à 59,99 € chez Amazon Marketplace, soit une baisse d'environ 33 % qui permet d'économiser 30,00…",
+        "date": "2026-12-16T00:00:43+01:00",
+        "source": "lesnumeriques.com",
+        "ts": 1797375643000
+      },
+      {
+        "title": "Bon plan : L'aspirateur robot Roborock Saros 20 Neo \"5 étoiles\" à 699,00 €",
+        "url": "https://www.lesnumeriques.com/aspirateur-robot/bon-plan-l-aspirateur-robot-roborock-saros-20-neo-5-etoiles-a-699-00-n269691.html",
+        "summary": "Le Roborock Saros 20 Neo passe à 699,00 € chez Fnac.com, Boulanger.com, Darty.com, Amazon Marketplace et Cdiscount Marketplace, soit une baisse d'environ 7 % qui permet d'économiser 50,00 €. Très efficace pour aspirer sur sols durs comme sur moquettes tout en assurant un lavage soigné, il affiche u…",
+        "date": "2026-12-16T00:00:29+01:00",
+        "source": "lesnumeriques.com",
+        "ts": 1797375629000
+      },
+      {
+        "title": "Bon plan : Le smartphone Apple iPhone 17 Pro 256 Go \"5 étoiles\" à 1 079,98 €",
+        "url": "https://www.lesnumeriques.com/telephone-portable/bon-plan-le-smartphone-apple-iphone-17-pro-256-go-5-etoiles-a-1-079-98-n269690.html",
+        "summary": "L'Apple iPhone 17 Pro passe à 1 079,98 € chez Cdiscount, soit une baisse d'environ 8 % et 98,02 € d'économie. Doté d'un design renouvelé, d'une très bonne autonomie et d'un volet photo réussi, il affiche la note maximale de 5/5 à ce jour dans nos tests.",
+        "date": "2026-12-16T00:00:21+01:00",
+        "source": "lesnumeriques.com",
+        "ts": 1797375621000
       }
     ],
     "politique": [
       {
-        "title": "Les Etats-Unis et l'Inde signent un accord commercial en marge du sommet des dirigeants du G20 à Miami",
-        "url": "https://www.franceinfo.fr/monde/usa/les-etats-unis-et-l-inde-signent-un-accord-commercial-en-marge-du-sommet-des-dirigeants-du-g20-a-miami_8329425.html#xtor=RSS-3-[lestitres]",
-        "summary": "Peu d'informations ont été données au sujet de cet accord entre Washington et New Delhi, qui tardait depuis plusieurs mois à se concrétiser.",
-        "date": "Mon, 14 Dec 2026 23:10:04 +0100",
-        "source": "francetvinfo.fr",
-        "ts": 1797286204000
-      },
-      {
-        "title": "EN DIRECT, guerre en Ukraine : La Russie et l’Ukraine confirment des cessez-le-feu pendant les fêtes",
-        "url": "https://www.lemonde.fr/international/live/2026/12/14/en-direct-guerre-en-ukraine-la-russie-et-l-ukraine-confirment-des-cessez-le-feu-pendant-les-fetes_6821338_3210.html",
-        "summary": "La Russie et l’Ukraine ont confirmé lundi que leurs forces allaient observer trois trêves à Noël, pour le jour de l’An et à l’occasion du Noël orthodoxe russe, dans le prolongement des annonces de Donald Trump la semaine dernière.",
-        "date": "Mon, 14 Dec 2026 22:43:20 +0100",
+        "title": "EN DIRECT, G20 de Miami : intelligence artificielle, guerre en Ukraine, soupçons de corruption… Donald Trump balaie de nombreux sujets lors de sa conférence de presse de clôture",
+        "url": "https://www.lemonde.fr/international/live/2026/12/16/en-direct-g20-de-miami-intelligence-artificielle-guerre-en-ukraine-soupcons-de-corruption-donald-trump-balaie-de-nombreux-sujets-lors-de-sa-conference-de-presse-de-cloture_6821562_3210.html",
+        "summary": "Le communiqué final du G20, surnommé « Déclaration de Doral », du nom de la ville près de Miami où s’est tenu le sommet organisé par Donald Trump, a été signé par la totalité des membres, à l’exception du Brésil. Il est par ailleurs précisé que « certains pays » ne se rallient pas au choix du prési…",
+        "date": "Wed, 16 Dec 2026 00:29:28 +0100",
         "source": "lemonde.fr",
-        "ts": 1797284600000
+        "ts": 1797377368000
       },
       {
-        "title": "Le Maroc nomme pour la première fois une ambassadrice en Israël après l'arrivée au pouvoir de Gadi Eisenkot",
-        "url": "https://www.franceinfo.fr/monde/israel/le-maroc-nomme-pour-la-premiere-fois-une-ambassadrice-en-israel-apres-l-arrivee-au-pouvoir-de-gadi-eisenkot_8329407.html#xtor=RSS-3-[lestitres]",
-        "summary": "Pour le roi du Maroc, Mohammed VI, la nomination d'un nouveau gouvernement israélien peut permettre de \"tourner la page\" de la coalition sortante de Benyamin Nétanyahou.",
-        "date": "Mon, 14 Dec 2026 22:30:14 +0100",
+        "title": "Le député RN Julien Odoul associe la gauche à une \"idéologie pédophile\", les députés PS réclament des sanctions",
+        "url": "https://www.franceinfo.fr/politique/front-national/le-depute-rn-julien-odoul-associe-la-gauche-a-une-ideologie-pedophile-les-deputes-ps-reclament-des-sanctions_8330940.html#xtor=RSS-3-[lestitres]",
+        "summary": "L'élu du Rassemblement national a fait un parallèle entre les affaires de violences sexuelles dans les écoles parisiennes et le refus de la gauche de voter une mesure rendant les viols en série sur des mineurs passibles de la réclusion criminelle à perpétuité.",
+        "date": "Wed, 16 Dec 2026 00:22:33 +0100",
         "source": "francetvinfo.fr",
-        "ts": 1797283814000
+        "ts": 1797376953000
       },
       {
-        "title": "Couches, protections intimes… Le Conseil d'Etat demande au gouvernement d'améliorer la prise en charge des textiles sanitaires à usage unique",
-        "url": "https://www.franceinfo.fr/economie/couches-protections-intimes-le-conseil-d-etat-demande-au-gouvernement-d-ameliorer-la-prise-en-charge-des-textiles-sanitaires-a-usage-unique_8329395.html#xtor=RSS-3-[lestitres]",
-        "summary": "Une loi votée en 2020 prévoyait d'appliquer à ces produits le principe du \"pollueur-payeur\", mais le gouvernement avait ensuite drastiquement limité l'application du texte, le restreignant aux seules lingettes.",
-        "date": "Mon, 14 Dec 2026 22:13:34 +0100",
+        "title": "Sommet du G20 à Miami : Emmanuel Macron se félicite de \"l'unité des Européens\" face à la Russie en Floride",
+        "url": "https://www.franceinfo.fr/monde/g20/direct-sommet-du-g20-a-miami-l-intelligence-artificielle-au-menu-des-discussions-mardi_8330367.html#xtor=RSS-3-[lestitres]",
+        "summary": "Lors du sommet organisé dans un golf de Donald Trump, le Premier ministre britannique, Andy Burnham, a dénoncé une \"propagande extrêmement insultante\" du chef de la diplomatie russe, Sergueï Lavrov.",
+        "date": "Wed, 16 Dec 2026 00:17:42 +0100",
         "source": "francetvinfo.fr",
-        "ts": 1797282814000
+        "ts": 1797376662000
       },
       {
-        "title": "Qui est Xenia Fedorova, expulsée du territoire français, accusée d'être la voix du Kremlin ?",
-        "url": "https://www.franceinfo.fr/monde/russie/qui-est-xenia-fedorova-expulsee-du-territoire-francais-accusee-d-etre-la-voix-du-kremlin_8329356.html#xtor=RSS-3-[lestitres]",
-        "summary": "Xenia Fedorova, accusée de relayer la propagande russe, a été interdite de territoire français durant l'été 2026. Ancienne patronne de RT France, elle était devenue une chroniqueuse régulière de CNews et d'Europe 1.",
-        "date": "Mon, 14 Dec 2026 21:59:05 +0100",
+        "title": "Le sommet du G20 organisé par Donald Trump se termine sans un mot sur l'Ukraine dans la déclaration finale",
+        "url": "https://www.franceinfo.fr/monde/g20/le-sommet-du-g20-organise-par-donald-trump-se-termine-sans-un-mot-sur-l-ukraine-dans-la-declaration-finale_8330970.html#xtor=RSS-3-[lestitres]",
+        "summary": "La Russie a salué, mardi, le refus opposé par les Etats-Unis face aux tentatives européennes d'inclure \"des passages politisés ou axés sur l'Ukraine\" dans le texte final.",
+        "date": "Wed, 16 Dec 2026 00:15:19 +0100",
         "source": "francetvinfo.fr",
-        "ts": 1797281945000
+        "ts": 1797376519000
       },
       {
-        "title": "Une vaste escroquerie aux cryptomonnaies démantelée, 2 600 victimes identifiées en Europe dont 600 en France",
-        "url": "https://www.franceinfo.fr/economie/bitcoin/une-vaste-escroquerie-aux-cryptomonnaies-demantelee-2-600-victimes-identifiees-en-europe-dont-600-en-france_8329344.html#xtor=RSS-3-[lestitres]",
-        "summary": "Pour les victimes françaises, le préjudice est estimé à 11 millions d'euros, sur un total de 48 millions d'euros.",
-        "date": "Mon, 14 Dec 2026 21:35:17 +0100",
+        "title": "Emmanuel Macron appelle le RN à \"tirer les conclusions\" de l'opposition de la famille de Ginette Kolinka à sa présence à l'hommage national",
+        "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-emmanuel-macron-appelle-le-rn-a-tirer-les-conclusions-de-l-opposition-de-la-famille-a-sa-presence_8330961.html#xtor=RSS-3-[lestitres]",
+        "summary": "\"Les engagements de madame Kolinka, ses déclarations, les souhaits de la famille, devraient conduire chacun à en tirer les conclusions\", a insisté le chef de l'Etat, mardi, en marge du sommet du G20 à Miami.",
+        "date": "Tue, 15 Dec 2026 23:42:40 +0100",
         "source": "francetvinfo.fr",
-        "ts": 1797280517000
+        "ts": 1797374560000
+      },
+      {
+        "title": "EN DIRECT, guerre en Ukraine : sept morts dans une attaque de missiles balistiques sur Kiev",
+        "url": "https://www.lemonde.fr/international/live/2026/12/15/en-direct-guerre-en-ukraine-sept-morts-dans-une-attaque-de-missiles-balistiques-sur-kiev_6821338_3210.html",
+        "summary": "Selon le médiateur pour les droits humains ukrainien, Dmytro Lubinets, les victimes « se trouvaient simplement à un arrêt de transports en commun » pour « attendre leur bus ». L’attaque russe, menée mardi soir, a aussi fait dix blessés, dont quatre enfants, selon le maire de la ville, Vitali Klitsc…",
+        "date": "Tue, 15 Dec 2026 22:22:48 +0100",
+        "source": "lemonde.fr",
+        "ts": 1797369768000
       }
     ],
     "ia": [
       {
-        "title": "Apple reporte certaines fonctionnalités d'intelligence artificielle pour ses montres connectées en raison de p - Boursorama",
-        "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxPR0RTeVNtbVExX3h3eVZXNjFOTkF0cGdDd1d6RzJ5YmZyVEF0Um9Tb0dHaGlMNm5ndTRCbW5DVlk4VTJCSDZXcDNUd3lXOHdLYXNpZEl2bUpHQTVjMUhLb290MV81NHN0LTZRTDd6cnMyWjlxMEpJcTRNRmw3bFgtYVVMNmhPMXo2WWFPYmFudlRyN0ZBQ1pFc1cyZlFCcVVlQVZCa05FaDFPU0I5cDlBOXFqRExxT2tMckF1OGVqaEhmaUFETHU5ZjJuQ3VOUmNLczB3d1pjeU52ODJPSDMyVUd0Wl9wUmtHcEpKbFV1UkdGMHA1R2Q5a3BMWFlZQnQ5dDU2TnJacTBGc2JZZDhMbmZUYkJhaWFpamhtcEJ5S0tCclRndVVYVWlSUGFUV2dISmp1X0gtcEtRWjhZLVM4U0R0c05SWV9HTk5talFYeERMM0tkdEZGbUxNSG1kbERHYWdOWjJHSErSAe4CQVVfeXFMTVFCb3VDekp1WURhTTFLeE5MdjVSc0YxQjNXbk1iS3BBVUNJNUNmcVZkXzNDTDg3TUdzbHpUQjZrX2JsYmlIUW5POEF5MDV5UlREaE9yeEZMWmRpbGRLLVpGX2lpVmhZV0NXc1VxT2toVWZRTjFhNWVwTy1IUnBWSkt6c2Y1MjNGRzRUS3BBWmVZbW94bFVaeXg5cjFzVVJBZFdhcUNzRWcyMFJCaHhsQm9oVS1tOUJaQzdTV0psWGxaN0tPT19sT1prNFk0NUxMc2h6X3Z2TE1COHduMUw1dUZiNjZmWmtlTjkzXzRhS0xLaXRMYzYtd0RDRUxFR292VHpJd2xOVmRSSUV0SzZjdS1rcnNmM29SNDlOeV9FU3B4eEx4S3g1VHZ6cndxZDBsaTd1RHhzalhXZVZhMXhsR2lEbnBIVXZOUXd6WF9hMUh5QlNFeGZwVlNOYTZJSGNlX0h3WDlwVXNpNEVISGZB?oc=5",
-        "summary": "Apple reporte certaines fonctionnalités d'intelligence artificielle pour ses montres connectées en raison de p Boursorama",
-        "date": "Mon, 14 Dec 2026 22:09:25 GMT",
+        "title": "Au G20, Pékin et Washington balaient l’idée d’un encadrement de l’IA - Le Temps",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaENuUGRBNkxUNmlrSFo0VEpVSmNpLUFqZjd2M3dBcjRmUEpLU3pRLUY0cnlfeVZ1WWtTQnVNVkZkTkdFR1duNEFhUTVPR1JoS1NucVhjcG9RRVFPOVM1aDZUR0JHU3lHd0pFQXpnUTBKRU04T0NXU3E0UlRkMW03U3RTNHplMTFFdDViQkdjUS1nTFlRcllUZ0psWGs?oc=5",
+        "summary": "Au G20, Pékin et Washington balaient l’idée d’un encadrement de l’IA Le Temps",
+        "date": "Wed, 16 Dec 2026 00:53:51 GMT",
         "source": "news.google.com",
-        "ts": 1797286165000
+        "ts": 1797382431000
       },
       {
-        "title": "Avec Skydive, ChatGPT montre à Siri AI comment contrôler le Mac à la voix - MacGeneration",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSmZBMjEtWXdnUkdRUGlfOGVZVlhNRXNZNEN1aGR1WVJzN0o2eGNhdjl2ZG9MVlEyYkllZ2x2a2tXSnpTQzJXYlFpaE5vRDBMYkJEOHRtM3ZWc1ZZZ3NUX1RmOFgyXzlNWHRTYzF3aHE4RGRBZmc1M1c1cjFTTHdOSzhCRGhERWZybms0SWN6ZERLdVgtQ1ZSVUpFcGlaeFNxbE9mWXdLNjl2QlhfYjItVWRXdUJ5ZGRuT1F2SVJEZHdvQmZYUjFDcg?oc=5",
-        "summary": "Avec Skydive, ChatGPT montre à Siri AI comment contrôler le Mac à la voix MacGeneration",
-        "date": "Mon, 14 Dec 2026 21:52:00 GMT",
+        "title": "L’Australie enquête sur des liens criminels avec les cyberattaques, Albanese appelle à encadrer l’intelligence artificielle (IA) - Zonebourse Suisse",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQVzF5V1pPOHpYekZ4V2N2YnBiNXRPR0p1ckR5djA4Nk4tS0ItS3dmekZTUEMwM29FSUFyQ0pPSlNVN1FWckNkOURJOWZKOHp5TEdWS1lsOXNrUTVtYWNZM0Q1QlE5UTJsbUwtbksza00zcGQwcVB6bDZaMC1MSTV2VWN3VnRQTExZVWViU0ZqakJkWEpWLTUycDhKUThYa1RSNVdwM2M2TFpZQVVRZUlrTGx1ZG03OUtvUmRzdS1kYnZSeEstNXlmU1R4OFlMejBJUUhLSmd4VUJJNzhvY24yZ2wzbld3aUFZbjRwTHVnVQ?oc=5",
+        "summary": "L’Australie enquête sur des liens criminels avec les cyberattaques, Albanese appelle à encadrer l’intelligence artificielle (IA) Zonebourse Suisse",
+        "date": "Wed, 16 Dec 2026 00:11:13 GMT",
         "source": "news.google.com",
-        "ts": 1797285120000
+        "ts": 1797379873000
       },
       {
-        "title": "Assurance maladie : vers une intelligence artificielle publique pour répondre aux questions de santé ? Le gouvernement l’envisage dès 2027 - Sud Ouest",
-        "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxObl9sanpoMi14S05uMVg0VVJQT2ppZkE5dzJORGsyTVVGa0xBX1JjV3d1ekxZQ0dUem9kV2NoYnRCZDNHSlVuX0dHQ1hnM092OUg2MEZWV3NTM1VLYVFLYTZibGwtMjB0aGl4U19CbEF0SUg0bmY4a3ZxVl9XY28tSnNYdXFQeGo0UjZhcFFiWmkyVmU3LWhWRGZuMmh5ZWxuUWZPVmZnaGR5QmRLUjU4aUVBVW9EaHo1TWlvVG9yeWxEaE9WakxkemlSdFlyMDM4YzY3YkZac3o4Vmk5bDZ0OG1UX2RfT21kT3c3WUhLWFVYcUhoR0cwX295UVhIek5ZVWQ0Q2hMeWk?oc=5",
-        "summary": "Assurance maladie : vers une intelligence artificielle publique pour répondre aux questions de santé ? Le gouvernement l’envisage dès 2027 Sud Ouest",
-        "date": "Mon, 14 Dec 2026 21:25:06 GMT",
+        "title": "EN DIRECT, G20 de Miami : intelligence artificielle, guerre en Ukraine, soupçons de corruption… Donald Trump balaie de nombreux sujets lors de sa conférence de presse de clôture - Le Monde.fr",
+        "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPbDhqbnd2QTdoTzlGdUVmVl91ci1iZEhkbEZSN3hRMVZWZzlkaG9CTWpxa3pOLWZCb2JYdWQ0cHE4YkFvRmgybExBX2JNM1hHb3ZvWFd3RTlsai1SSmFSQXY1MUVJdWk2UjZVclVxazdSbnZOM0kwVm1PYkowRGJyTVVra05jdm5uNlRuR29tN0ZXOTlhc3h1YmhUdDd1b2ZzbnZwakJPejNyb0V0QzVKZm9MbWdWS1hkTldLYnRpVWUybmFQUXRtREM3aFNIaHl0ZHFXa3J3UjV2cWU2ektsUmZLbDUzVlM3VVptcFZSeEd0MnYyRU8zY3lVR3ZZQjVxTHFWaEM0VVZhcVQ4bHg1N2NmNW5UcXN2N1R1b1FTNmhMdnpUb25hTWZkVU5tSXBuUnhZNGJwbkdkU2diN1VUVld1cFl4ZGUtc0NiN3g5UTk3aVpxVnJQNmFPMGFpdk0?oc=5",
+        "summary": "EN DIRECT, G20 de Miami : intelligence artificielle, guerre en Ukraine, soupçons de corruption… Donald Trump balaie de nombreux sujets lors de sa conférence de presse de clôture Le Monde.fr",
+        "date": "Tue, 15 Dec 2026 23:38:25 GMT",
         "source": "news.google.com",
-        "ts": 1797283506000
+        "ts": 1797377905000
       },
       {
-        "title": "Apple reporte sine die le lancement de certaines fonctionnalités de ses montres connectées fondées sur l’intelligence artificielle, rapporte Bloomberg News - Zonebourse Suisse",
-        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNSVJCNlM1SXY5MWtBN3RWbExKUXBSeVcyZE1JRmxNVnk5aEhfZi1ZS2tpcUpGWWRJVGs2Uks2aE5CNnhLUWVJRkljZ3FIRk9wYUcxZnA1MHVLaHNqbFV4NVlaenpfd29WcDR0NThocHpVWU1WRkdDX0pBOFJZTXdULTRPM3JlVlJpZlNaX3RFMGtzRVNlZE9faHF3T2JHVVd1dDh2cGd5MjNEM1BZRGlVMnM5Q0tjMl9NMWtURHVkOGZ6UmZZWlZHMTBELXJXOTBUbGMweGI4YUMyeEZvekVYUDlXdVVIMWxSQzVXVUFLQTItZw?oc=5",
-        "summary": "Apple reporte sine die le lancement de certaines fonctionnalités de ses montres connectées fondées sur l’intelligence artificielle, rapporte Bloomberg News Zonebourse Suisse",
-        "date": "Mon, 14 Dec 2026 21:09:00 GMT",
+        "title": "G20 : Donald Trump rejette \"catégoriquement\" toute forme de régulation mondiale de l'IA - France 24",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbkk5djhJNlgwQnhZLXVYV2VkUDl5MkNSTTV0NndHQVVxajR3TXVabXVqeHYyTUp2V2hEVjFYSVdPcGpZRDQzZmNteG5yVXpaZmJ2LTRkNGZWd1hKWFNWMFZidl9OdHpwdmxXOTZ0cERNZWxYTVpRS2Vqemd2MlVXbjhpUy1ZblVGUXNXUFVRRzJ3QlYxQ3IzQVc3d2lQNEV5RW9tWldtV2pfVnNPaFJTZ1A5Y2tydlp0ZGhyNGNaLVNWbDJwVWpITk1mZjFmU1FRNzUzUC14bU4xU1g4?oc=5",
+        "summary": "G20 : Donald Trump rejette \"catégoriquement\" toute forme de régulation mondiale de l'IA France 24",
+        "date": "Tue, 15 Dec 2026 23:13:00 GMT",
         "source": "news.google.com",
-        "ts": 1797282540000
+        "ts": 1797376380000
       },
       {
-        "title": "Oracle prévoit un chiffre d’affaires au troisième trimestre supérieur aux attentes grâce à la demande pour le cloud d’intelligence artificielle - Zonebourse Suisse",
-        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOSjJhVjFHdDdzUGZwQ1UwQ3BhR19HamRiLWxtOVNxYmYzUXJKWHhEM0d6NE5lRkl6MHVycWtSVWtURm91VERtbGZETVpmcVVkbnNMS2ttUEV4UVZXd01LX0pmWVBhTGw4QzBGR2pidjdGQkhuNm5OM1ZOaGFjbzh5dWVTeTE3WEpxaUpjdnVEd3F1RUtROEhQazN2bjdfdXBRR3RrbERkQXZOUVZVNGxoemlXc3Z1VjZ5LWtreFNXa0dzRVNLSXg1OVlpbXZwT0luZUMxelA1cEVWcXZRcFE3RmplTzJSdjl2aVNBUG54Mzg?oc=5",
-        "summary": "Oracle prévoit un chiffre d’affaires au troisième trimestre supérieur aux attentes grâce à la demande pour le cloud d’intelligence artificielle Zonebourse Suisse",
-        "date": "Mon, 14 Dec 2026 21:06:48 GMT",
+        "title": "Au G20, Trump rejette \"catégoriquement\" toute forme de régulation mondiale de l'IA - France 24",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdjlJSXVuSEZYS3IyczNSSGNLTEFXdVdpanBsV1VxQjdtY2FHdzRZcGZTLUF1bzBDUktjSEN4cXVmSnRPaVQ3LXdrbm5neUJ3bi1zZWJfaUFkWXVaaENIdUlRUW1uTE05a002RHMxZFY5YzNkTVlBM1JmSDZPeVByWUtSbWlEWFktWHA0OEUzeHg4dktnelVyU0tMM0ZOQzJaQTQ1OVk2Zjh6NFFtUHpxenhLek9KdkEyTW5Lb3lsRjBNb2RFU1JPUGptdGhEWVVmMEZTYU5vY2NYdw?oc=5",
+        "summary": "Au G20, Trump rejette \"catégoriquement\" toute forme de régulation mondiale de l'IA France 24",
+        "date": "Tue, 15 Dec 2026 23:13:00 GMT",
         "source": "news.google.com",
-        "ts": 1797282408000
+        "ts": 1797376380000
       },
       {
-        "title": "Dans les lycées, l’usage de l’IA encadré différemment - JHM",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE53Vlk1NDFaSXZuNXUtZzJkY1B6QkJVYWxDakdNSVB6OEpiVk9WOEx1bW9GRFhrM3RmOVlmcmh2NzZZbUdZTjVxZmFEY1dCU0xsenZUX2JhM0VpY1d5bWtNblYzdkNkR3h6ZEJUbF9qODRtY1Bh?oc=5",
-        "summary": "Dans les lycées, l’usage de l’IA encadré différemment JHM",
-        "date": "Mon, 14 Dec 2026 21:00:00 GMT",
+        "title": "Trump, Xi et les Européens divergent sur les règles mondiales encadrant l’IA - Zonebourse Suisse",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUHpzX2E0Ukc5aUVHWVBvbENtaGV2c0ZVTnFNVE1pUER1N2pwSXdqRTFWTjVfN3hPSDVpMWFKcVVqSXBCT2NBTU9id2Zld1pPMER4cWQ0ZEh2NWFMMXg3SENWWnpPSjFxa3RkbEg3WHFGSGlEaG1xNGFXSU9JeGVEcXItM2otMU40S0VlWUIzbXh3OVJwbXRVaGQ1bGZ5S3B4WmE1SE1XZjZXdW02ZnJuNnE0SnluOGN4ZVRRZC1fQVhSUWRsdS1jZHRzTlo1V3JTdUE?oc=5",
+        "summary": "Trump, Xi et les Européens divergent sur les règles mondiales encadrant l’IA Zonebourse Suisse",
+        "date": "Tue, 15 Dec 2026 23:11:52 GMT",
         "source": "news.google.com",
-        "ts": 1797282000000
+        "ts": 1797376312000
       }
     ]
   }
