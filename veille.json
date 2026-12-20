@@ -1,206 +1,206 @@
 {
-  "generated": "2026-12-19T10:42:11.113Z",
-  "dateLabel": "samedi 19 décembre 2026",
+  "generated": "2026-12-20T10:45:29.758Z",
+  "dateLabel": "dimanche 20 décembre 2026",
   "demo": false,
   "categories": {
     "sciences": [
       {
-        "title": "En 1938, le dernier habitant de cette ville du Nevada part en barque : engloutie sous 18 mètres d'eau, elle est aujourd'hui de nouveau à l'air libre",
-        "url": "https://www.futura-sciences.com/planete/actualites/ville-1938-dernier-habitant-cette-ville-nevada-part-barque-engloutie-sous-18-metres-eau-elle-aujourdhui-nouveau-air-libre-prf21-140030/#xtor%3DRSS-8",
-        "summary": "Pendant plusieurs décennies, les vestiges d’une ancienne ville américaine ont été dissimulés sous les eaux de l’un des plus grands réservoirs artificiels des États-Unis. Aujourd’hui, ils sont de nouveau accessibles à pied, témoignant d’un bouleversement majeur du paysage.",
-        "date": "Sat, 19 Dec 2026 11:29:54 +0100",
+        "title": "En 1630, huit marins anglais sont laissés par erreur sur une île de l'Arctique : neuf mois plus tard, les navires les retrouvent tous vivants",
+        "url": "https://www.futura-sciences.com/planete/actualites/arctique-1630-huit-marins-anglais-sont-laisses-erreur-ile-arctique-neuf-mois-plus-tard-navires-retrouvent-tous-vivants-prf21-140045/#xtor%3DRSS-8",
+        "summary": "Au XVIIᵉ siècle, une expédition baleinière anglaise tourne au cauchemar pour huit hommes. Livrés à eux-mêmes sur une île de l’Arctique, sans équipement adapté et avec très peu de vivres, ils vont devoir redoubler d’ingéniosité pour affronter l’hiver polaire.",
+        "date": "Sun, 20 Dec 2026 11:29:49 +0100",
         "source": "futura-sciences.com",
-        "ts": 1797676194000
+        "ts": 1797762589000
       },
       {
-        "title": "Les dominombres, l’énigme maths du « Monde » nᵒ 124",
-        "url": "https://www.lemonde.fr/sciences/article/2026/12/19/les-dominombres-l-enigme-maths-du-monde-n-124_6823401_1650684.html",
-        "summary": "Jouer aux dominos peut parfois s’avérer particulièrement ennuyeux. Heureusement, on peut toujours compter sur Mickaël Launay pour corser les jeux les plus basiques.",
-        "date": "Sat, 19 Dec 2026 10:00:11 +0100",
-        "source": "lemonde.fr",
-        "ts": 1797670811000
-      },
-      {
-        "title": "Réincarnation : une base de 2 254 cas révèle un curieux schéma, mais les chercheurs n'y voient aucune preuve",
-        "url": "https://www.futura-sciences.com/sante/actualites/medecine-reincarnation-base-2-254-cas-revele-curieux-schema-mais-chercheurs-ny-voient-aucune-preuve-k8p9-140280/#xtor%3DRSS-8",
-        "summary": "Une mort violente raccourcirait-elle le délai avant une nouvelle naissance ? C'est ce que suggère une étude publiée en octobre 2026 dans la revue Psychology of Consciousness. Des chercheurs ont analysé 1 600 cas de supposées réincarnations. Leurs résultats sont intrigants, même s'ils restent...",
-        "date": "Sat, 19 Dec 2026 10:00:00 +0100",
+        "title": "Cette mère ressentait une tristesse brutale à chaque tétée : ce phénomène méconnu a un nom et une explication",
+        "url": "https://www.futura-sciences.com/sante/actualites/naissance-cette-mere-ressentait-tristesse-brutale-chaque-tetee-ce-phenomene-meconnu-nom-explication-k8p9-140320/#xtor%3DRSS-8",
+        "summary": "Une jeune maman ressent une tristesse intense, mais uniquement pendant les tétées. Pas avant, pas après. Un tableau clinique déconcertant qui a mis les médecins face à un phénomène rare et encore mal compris. Peut-on vraiment déprimer à cause de l'allaitement lui-même ?",
+        "date": "Sun, 20 Dec 2026 10:00:00 +0100",
         "source": "futura-sciences.com",
-        "ts": 1797670800000
+        "ts": 1797757200000
       },
       {
-        "title": "Un dégazage volcanique d'une ampleur inédite",
-        "url": "https://www.sciencesetavenir.fr/fondamental/le-secret-du-volcan-cracheur-de-methane_196828?xtor=RSS-10",
-        "summary": "En Éthiopie, le volcan Fentale a relâché plus de 38.000 tonnes de méthane en quelques semaines, sans entrer en éruption. Une découverte inédite qui révèle un mécanisme souterrain jusqu’ici inconnu.",
-        "date": "Sat, 19 Dec 2026 09:00:00 +0000",
+        "title": "Les visages enfouis d’une cité maya",
+        "url": "https://www.sciencesetavenir.fr/archeo-paleo/au-guatemala-une-trentaine-de-visages-sculptes-refont-surface-dans-une-cite-maya_196830?xtor=RSS-4",
+        "summary": "L’une des plus importantes cités-États précolombiennes, El Mirador, a livré un ensemble exceptionnel de têtes sculptées.",
+        "date": "Sun, 20 Dec 2026 09:00:00 +0000",
         "source": "sciencesetavenir.fr",
-        "ts": 1797670800000
+        "ts": 1797757200000
       },
       {
-        "title": "Ce qui arrive au Gange n’était plus arrivé depuis 1 300 ans, et les scientifiques savent qui accuser",
-        "url": "https://www.futura-sciences.com/planete/actualites/eau-ce-arrive-gange-netait-plus-arrive-depuis-1-300-ans-scientifiques-savent-accuser-g6r7-140337/#xtor%3DRSS-8",
-        "summary": "Le Gange est source d’eau pour des centaines de millions de personnes. Une eau que l’on savait déjà polluée. Et des scientifiques nous apprennent aujourd’hui qu’une autre menace plane sur les populations locales.",
-        "date": "Sat, 19 Dec 2026 09:00:00 +0100",
+        "title": "Des graines ont fait le tour de la Lune en 1971 : à leur retour, elles ont été plantées partout aux États-Unis",
+        "url": "https://www.futura-sciences.com/sciences/actualites/lune-graines-ont-fait-tour-lune-1971-leur-retour-elles-ont-ete-plantees-partout-etats-unis-g6r7-140343/#xtor%3DRSS-8",
+        "summary": "Nous sommes le 31 janvier 1971 et Stuart Roosa s’apprête à décoller à bord d’Apollo 14, direction la Lune. Mais il ne voyage pas seul. Aux côtés de ses deux coéquipiers, Alan Shepard et Edgar Mitchell, l’astronaute emporte près de 500 graines d’arbres, soigneusement rangées dans son sac...",
+        "date": "Sun, 20 Dec 2026 09:00:00 +0100",
         "source": "futura-sciences.com",
-        "ts": 1797667200000
+        "ts": 1797753600000
       },
       {
-        "title": "Mémoire : cet ingrédient présent dans presque toutes les assiettes pourrait l’abîmer, surtout chez les hommes",
-        "url": "https://www.futura-sciences.com/sante/actualites/memoire-memoire-cet-ingredient-present-presque-toutes-assiettes-pourrait-abimer-surtout-chez-hommes-g6r7-140335/#xtor%3DRSS-8",
-        "summary": "Un morceau de pain, quelques tranches de jambon, du fromage, une pizza… Sans en avoir conscience, nous dépassons souvent largement les quantités recommandées pour ce condiment. Un excès qui ne menacerait pas seulement le cœur : des chercheurs viennent de montrer qu’il pourrait aussi favoriser un...",
-        "date": "Sat, 19 Dec 2026 08:00:00 +0100",
+        "title": "Une boisson consommée par des millions de Français associée à des lésions du cerveau liées à la démence",
+        "url": "https://www.futura-sciences.com/sante/actualites/maladie-alzheimer-boisson-consommee-millions-francais-associee-lesions-cerveau-liees-demence-g6r7-140340/#xtor%3DRSS-8",
+        "summary": "Le mythe du petit verre quotidien protecteur vient de voler en éclats. Une vaste étude brésilienne établit un lien direct entre la consommation d'alcool, même modérée, et le risque de démence et d'Alzheimer. Plus troublant encore : les lésions persistent longtemps après l'arrêt.",
+        "date": "Sun, 20 Dec 2026 08:00:00 +0100",
         "source": "futura-sciences.com",
-        "ts": 1797663600000
+        "ts": 1797750000000
+      },
+      {
+        "title": "Ce bassin de Yellowstone était d'un bleu profond dans les années 1880 : les pièces jetées par les visiteurs ont changé sa couleur",
+        "url": "https://www.futura-sciences.com/planete/actualites/terre-ce-bassin-yellowstone-etait-bleu-profond-annees-1880-pieces-jetees-visiteurs-ont-change-couleur-prf21-140057/#xtor%3DRSS-8",
+        "summary": "Elle était l'une des sources chaudes les plus spectaculaires de Yellowstone, avec son bleu profond presque irréel. Mais en quelques décennies, la Morning Glory Pool a changé de visage. En cause : un comportement des visiteurs dont les conséquences ont été bien plus importantes qu'on ne l'imagine.",
+        "date": "Sun, 20 Dec 2026 07:01:07 +0100",
+        "source": "futura-sciences.com",
+        "ts": 1797746467000
       }
     ],
     "tech": [
       {
-        "title": "Ca Mau : Susciter la passion pour l'innovation technologique chez les jeunes et les enfants. - Vietnam.vn",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOU03dW94YURKSDJNdTlKNzUxYS1fd1Z0eU9pTTJoN3hVTWZmVlFwT0twRmZDOHBlcVQzcC1sV056QjQ1b0JXa0xFcmZpSFlfaWFTVlBIaTFvNXVzSF9vVlVzSkRxTk5fNDMzb0lULXlNTzBXclJFRmQ5MzZNZkFsZ2prNjJsZVZPZmN6VHRQdElfYVV4YU1zYlBReVktbjg2?oc=5",
-        "summary": "Ca Mau : Susciter la passion pour l'innovation technologique chez les jeunes et les enfants. Vietnam.vn",
-        "date": "Sat, 19 Dec 2026 10:15:59 GMT",
-        "source": "news.google.com",
-        "ts": 1797675359000
-      },
-      {
-        "title": "Grâce à cette fonctionnalité des Samsung Galaxy, dites automatiquement adieu à vos captures d'écran inutiles pour retrouver du stockage",
-        "url": "https://www.lesnumeriques.com/telephone-portable/grace-a-cette-fonctionnalite-des-samsung-galaxy-dites-automatiquement-adieu-a-vos-captures-d-ecran-inutiles-pour-retrouver-du-stockage-n269795.html",
-        "summary": "Vous prenez régulièrement des captures d'écran pour les partager à vos proches mais oubliez de les supprimer ensuite (les captures, pas vos proches...) ? Et ces images inutiles finissent par occuper un espace de stockage non négligeable dans votre smartphone Samsung Galaxy ? Voici une astuce qui va…",
-        "date": "2026-12-19T11:04:00+01:00",
-        "source": "lesnumeriques.com",
-        "ts": 1797674640000
-      },
-      {
-        "title": "Noël 2026 : 7 cadeaux tech insolites, décalés… mais vraiment utiles",
-        "url": "https://www.lesnumeriques.com/societe-numerique/noel-2026-7-cadeaux-tech-insolites-decales-mais-vraiment-utiles-415-a269162.html",
-        "summary": "Marre d’offrir à Noël des chaussettes ou des coffrets de parfum ? Voici notre sélection d’objets tech improbables qui feront sourire au déballage avant de devenir indispensables au quotidien.",
-        "date": "2026-12-19T11:00:00+01:00",
-        "source": "lesnumeriques.com",
-        "ts": 1797674400000
-      },
-      {
-        "title": "« Il est temps que j’écrive quelque chose de compréhensible » : visé par un appel au boycott, le mathématicien d’Anthropic qui a démontré l’hypothèse de Riemann s’excuse",
-        "url": "https://www.numerama.com/sciences/2404869-il-est-temps-que-jecrive-quelque-chose-de-comprehensible-vise-par-un-appel-au-boycott-le-mathematicien-danthropic-qui-a-demontre-lhypothese-de-riemann-s.html",
-        "summary": "Accusé de publier des démonstrations mathématiques incompréhensibles, Levent Alpöge a présenté ses excuses le 18 décembre. Le chercheur affirme avoir rencontré d’importantes difficultés avec les garde-fous de l’intelligence artificielle de son propre employeur.",
-        "date": "Sat, 19 Dec 2026 09:47:11 +0000",
+        "title": "Mistral 5, widgets Claude et résolution de JEPA – le récap tech de la semaine",
+        "url": "https://www.numerama.com/tech/2404481-mistral-5-widgets-claude-et-resolution-de-jepa-le-recap-tech-de-la-semaine.html",
+        "summary": "Cette semaine, Mistral a lancé sa nouvelle génération Mistral 5 avec deux modèles, Nano et Flash, distribués via des fichiers torrent. Anthropic, de son côté, permet de créer ses propres widgets pour iPhone et Android en les décrivant simplement à Claude. Enfin, un doctorant affirme avoir « entière…",
+        "date": "Sun, 20 Dec 2026 10:40:00 +0000",
         "source": "numerama.com",
-        "ts": 1797673631000
+        "ts": 1797763200000
       },
       {
-        "title": "Bon plan : La carte graphique AMD Radeon RX 9070 Asus à 1 039,00 € (-17%)",
-        "url": "https://www.lesnumeriques.com/carte-graphique/bon-plan-la-carte-graphique-amd-radeon-rx-9070-asus-a-1-039-00-17-n269848.html",
-        "summary": "Actuellement notée 4,5/5 par notre rédaction, la carte graphique AMD Radeon RX 9070 assure un jeu fluide en définition 1440p tout en contenant sa consommation électrique. Son prix descend à 1 039,00 € chez Amazon, soit une baisse d'environ 17 % qui permet d'économiser 214,99 €.",
-        "date": "2026-12-19T10:18:10+01:00",
+        "title": "Frigo collé au mur : quelle distance laisser derrière pour moins consommer d’électricité ?",
+        "url": "https://www.lesnumeriques.com/refrigerateur/frigo-colle-au-mur-quelle-distance-laisser-derriere-pour-moins-consommer-d-electricite-n269817.html",
+        "summary": "Coller votre réfrigérateur contre le mur pour gagner de la place semble anodin, mais ce mauvais réflexe alourdit directement votre facture d’électricité et fatigue le moteur.",
+        "date": "2026-12-20T11:04:00+01:00",
         "source": "lesnumeriques.com",
-        "ts": 1797671890000
+        "ts": 1797761040000
       },
       {
-        "title": "Les codes promo les plus utilisés de la semaine",
-        "url": "https://www.lesnumeriques.com/societe-numerique/les-codes-promo-les-plus-utilises-de-la-semaine-n269846.html",
-        "summary": "Chaque samedi, retrouvez notre sélection des codes promo qui ont le plus séduit les lecteurs des Numériques, ainsi que les enseignes les plus populaires des 7 derniers jours. Une veille efficace pour ne rien rater des meilleures promotions en cours.",
-        "date": "2026-12-19T10:05:04+01:00",
+        "title": "Les 7 meilleurs romans de science-fiction et de fantasy à offrir à Noël 2026",
+        "url": "https://www.numerama.com/pop-culture/2402215-les-meilleurs-romans-de-science-fiction-et-de-fantasy-a-offrir-a-noel-2026.html",
+        "summary": "Envie de glisser un peu d'évasion sous le sapin ? De la science-fiction qui fait voyager aux confins de l'univers, aux mondes fantastiques peuplés de créatures extraordinaires, voici une sélection de romans à offrir aux amateurs d'imaginaire pour Noël 2026.",
+        "date": "Sun, 20 Dec 2026 09:30:00 +0000",
+        "source": "numerama.com",
+        "ts": 1797759000000
+      },
+      {
+        "title": "Filtre de vidange du lave-linge : où se trouve-t-il et comment le nettoyer ?",
+        "url": "https://www.lesnumeriques.com/lave-linge/w-e-filtre-de-vidange-du-lave-linge-ou-se-trouve-t-il-et-comment-le-nettoyer-n269820.html",
+        "summary": "Caché derrière une petite trappe en bas du lave-linge, le filtre de vidange est souvent oublié. L’ignorer favorise pourtant mauvaises odeurs, linge trempé et pannes coûteuses.",
+        "date": "2026-12-20T10:23:00+01:00",
         "source": "lesnumeriques.com",
-        "ts": 1797671104000
+        "ts": 1797758580000
+      },
+      {
+        "title": "La pépite d’exploration Hell is Us passe à prix mini sur PS5",
+        "url": "https://www.numerama.com/pop-culture/2404657-la-pepite-dexploration-hell-is-us-passe-a-prix-mini-sur-ps5.html",
+        "summary": "[Deal du jour] Ni carte, ni marqueur de quête, ni boussole. Hell is Us a fait le pari de laisser le joueur se débrouiller seul, et ce pari a largement séduit. L'aventure de Rogue Factor profite d'une belle baisse de prix sur PS5.",
+        "date": "Sun, 20 Dec 2026 08:30:00 +0000",
+        "source": "numerama.com",
+        "ts": 1797755400000
+      },
+      {
+        "title": "Forfait Flytel Confort : 100 Go en France et 50 Go en Suisse pour 19,99 €/mois",
+        "url": "https://www.lesnumeriques.com/forfait-mobile/forfait-flytel-confort-100-go-en-france-et-50-go-en-suisse-pour-19-99-mois-n269645.html",
+        "summary": "Avec son forfait Confort à 19,99 €/mois, Flytel cible les personnes qui circulent entre la France et la Suisse. L'offre combine data, appels illimités et réseau Orange 5G.",
+        "date": "2026-12-20T09:00:00+01:00",
+        "source": "lesnumeriques.com",
+        "ts": 1797753600000
       }
     ],
     "politique": [
       {
-        "title": "Un incendie sur un site industriel classé Seveso seuil haut dans le Bas-Rhin, quatre personnes légèrement blessées",
-        "url": "https://www.franceinfo.fr/faits-divers/incendie/un-incendie-en-cours-sur-un-site-industriel-classe-seveso-seuil-haut-dans-le-bas-rhin-les-personnes-a-proximite-invitees-a-se-confiner_8336301.html#xtor=RSS-3-[lestitres]",
-        "summary": "L'incendie a été maîtrisé, et la préfecture précise que les fumées qui se sont dégagées ne présentent \"pas de risque de toxicité\".",
-        "date": "Sat, 19 Dec 2026 11:23:33 +0100",
+        "title": "Une manifestation pro-Nétanyahou dégénère en Israël, 43 policiers blessés",
+        "url": "https://www.franceinfo.fr/monde/israel/une-manifestation-pro-netanyahou-degenere-en-israel-29-policiers-blesses_8337204.html#xtor=RSS-3-[lestitres]",
+        "summary": "Le Premier ministre, Gadi Eisenkot, a condamné les violences et appelé l'opposition à se montrer \"responsable\".",
+        "date": "Sun, 20 Dec 2026 11:36:10 +0100",
         "source": "francetvinfo.fr",
-        "ts": 1797675813000
+        "ts": 1797762970000
       },
       {
-        "title": "Le groupe sud-coréen BTS rend hommage au cuisinier chinois tué dans le métro de New York",
-        "url": "https://www.franceinfo.fr/culture/musique/le-groupe-sud-coreen-bts-rend-hommage-au-cuisinier-chinois-tue-dans-le-metro-de-new-york_8336319.html#xtor=RSS-3-[lestitres]",
-        "summary": "\"Jacky\" Liang Jiecai, 42 ans, a été passé à tabac dans la soirée du 25 novembre et est décédé le 4 décembre des suites de ses blessures.",
-        "date": "Sat, 19 Dec 2026 11:10:07 +0100",
+        "title": "\"On se voit trop peu pour se prendre la tête\" : à l'approche de la présidentielle, ces Français ont décidé de ne pas parler politique à Noël",
+        "url": "https://www.franceinfo.fr/decouverte/noel/temoignages-on-se-voit-trop-peu-pour-se-prendre-la-tete-a-l-approche-de-la-presidentielle-ces-francais-ont-decide-de-ne-pas-parler-politique-a-noel_8321700.html#xtor=RSS-3-[lestitres]",
+        "summary": "Par crainte de mettre en lumière des fractures familiales, Simon, Marie-Dominique ou Pascal comptent boycotter les sujets politiques lors des fêtes de fin d'année. Un choix qui offre des moments apaisés, mais empêche aussi de se relâcher entièrement, témoignent-ils.",
+        "date": "Sun, 20 Dec 2026 11:29:20 +0100",
         "source": "francetvinfo.fr",
-        "ts": 1797675007000
+        "ts": 1797762560000
       },
       {
-        "title": "Budget 2027 : le mouvement sportif fait part de sa \"vive inquiétude face à la menace de disparition\" du Pass Sport en 2027",
-        "url": "https://www.franceinfo.fr/sports/budget-2027-le-mouvement-sportif-fait-part-de-sa-vive-inquietude-face-a-la-menace-de-disparition-du-pass-sport-en-2027_8336307.html#xtor=RSS-3-[lestitres]",
-        "summary": "Institué en 2021, ce dispositif est une aide de l'État de 50 euros déduite immédiatement de l'inscription en club ou en salle de sport. Il est actuellement réservé aux 6-17 ans dont le quotient familial n'excède pas 699 euros, aux jeunes en situation de handicap (AEEH, AAH) et aux étudiants boursie…",
-        "date": "Sat, 19 Dec 2026 10:51:58 +0100",
+        "title": "Un homme tué par balles et deux autres blessés près d'un point de deal à Lille",
+        "url": "https://www.franceinfo.fr/societe/drogue/un-homme-tue-par-balles-et-deux-autres-blesses-pres-d-un-point-de-deal-a-lille_8337411.html#xtor=RSS-3-[lestitres]",
+        "summary": "Une enquête criminelle a été ouverte des chefs d'homicide et tentatives d'homicide en bande organisée et association de malfaiteurs criminelle.",
+        "date": "Sun, 20 Dec 2026 11:23:54 +0100",
         "source": "francetvinfo.fr",
-        "ts": 1797673918000
+        "ts": 1797762234000
       },
       {
-        "title": "Mobilisation du 19 décembre : la CGT \"n'appelle pas\" à rejoindre le rassemblement parisien",
-        "url": "https://www.franceinfo.fr/societe/manifestations/direct-mobilisation-du-19-decembre-des-appels-a-manifester-dans-de-nombreuses-villes-70-000-policiers-et-gendarmes-deployes-en-france_8334879.html#xtor=RSS-3-[lestitres]",
-        "summary": "Les appels à manifester samedi contre la vie chère dans de nombreuses villes de France se sont multipliés ces dernières semaines.",
-        "date": "Sat, 19 Dec 2026 10:34:14 +0100",
+        "title": "En Équateur, les habitants désemparés face aux inondations provoquées par \"super El Niño\" et inquiets pour l'avenir",
+        "url": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/reportage-en-equateur-les-habitants-desempares-face-aux-inondations-provoquees-par-super-el-nino-et-inquiets-pour-l-avenir_8336712.html#xtor=RSS-3-[lestitres]",
+        "summary": "Le phénomène climatique a des conséquences gravissimes dans ce pays d'Amérique du Sud alors que le pire reste à venir, notamment sur la côte du nord de l'Equateur.",
+        "date": "Sun, 20 Dec 2026 11:20:01 +0100",
         "source": "francetvinfo.fr",
-        "ts": 1797672854000
+        "ts": 1797762001000
       },
       {
-        "title": "\"Un gâchis abominable\" : après 170 ans, le BHV se dirige vers une liquidation judiciaire, les salariés désabusés",
-        "url": "https://www.franceinfo.fr/economie/commerce/un-gachis-abominable-apres-170-ans-le-bhv-se-dirige-vers-une-liquidation-judiciaire-les-salaries-desabuses_8336265.html#xtor=RSS-3-[lestitres]",
-        "summary": "Après une audience à huis clos au tribunal des activités économiques de Paris, la décision a été mise en délibéré au 11 janvier. Les syndicats dénoncent un immense gâchis, alors que 650 salariés s'apprêtent à perdre leur emploi.",
-        "date": "Sat, 19 Dec 2026 10:31:07 +0100",
+        "title": "Présidentielle 2027 : le banquier d'affaires Matthieu Pigasse prône une \"coalition\" autour de Jean-Luc Mélenchon",
+        "url": "https://www.franceinfo.fr/elections/presidentielle-2027-le-banquier-d-affaires-matthieu-pigasse-prone-une-coalition-autour-de-jean-luc-melenchon_8337375.html#xtor=RSS-3-[lestitres]",
+        "summary": "Matthieu Pigasse a ainsi annoncé avoir renoncé à se présenter personnellement à la présidentielle.",
+        "date": "Sun, 20 Dec 2026 11:09:20 +0100",
         "source": "francetvinfo.fr",
-        "ts": 1797672667000
+        "ts": 1797761360000
       },
       {
-        "title": "Bouygues Telecom, Iliad, Orange et Altice signent un \"accord engageant\" en vue de la vente de SFR, toujours soumise à autorisation",
-        "url": "https://www.franceinfo.fr/economie/telecom/rachat-de-sfr/bouygues-telecom-iliad-orange-et-altice-signent-un-accord-engageant-en-vue-de-la-vente-de-sfr-toujours-soumise-a-autorisation_8336298.html#xtor=RSS-3-[lestitres]",
-        "summary": "Après des mois de négociations, l'accord conclu pour une cession à hauteur de 20,35 milliards d'euros se concrétise un peu plus.",
-        "date": "Sat, 19 Dec 2026 10:14:55 +0100",
-        "source": "francetvinfo.fr",
-        "ts": 1797671695000
+        "title": "EN DIRECT, guerre en Ukraine : la ville de Zaporijia « est soumise à des bombardements constants et brutaux de la part de la Russie », déplore Volodymyr Zelensky",
+        "url": "https://www.lemonde.fr/international/live/2026/12/20/en-direct-guerre-en-ukraine-la-ville-de-zaporijia-est-soumise-a-des-bombardements-constants-et-brutaux-de-la-part-de-la-russie-deplore-volodymyr-zelensky_6823647_3210.html",
+        "summary": "Au total, au cours des dernières vingt-quatre heures, quatre personnes ont été tuées dans l’oblast et 65 ont été blessées, précise le président ukrainien sur Telegram. Plus tôt dans la matinée, les autorités russes ont confirmé une nouvelle attaque contre le pont de Kertch en Crimée.",
+        "date": "Sun, 20 Dec 2026 11:02:11 +0100",
+        "source": "lemonde.fr",
+        "ts": 1797760931000
       }
     ],
     "ia": [
       {
-        "title": "Couteau, spectacle, pull ou bougie : j'ai testé pour vous, trouver des idées de cadeaux de Noël grâce à l'IA - Le Figaro",
-        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNMm5yeWhZSnV0Q1RQeENGM3lGUlF3RUYtNENCQVZZWDRIaEU5N18yWURWSlc1ODRuaFoyOXpfa3phSEsyaGNrRU41a3JHQ0o0V2ZWeHdRWmc4UTMtQWxRQ0FxaHBXSld1eE5UQTRBRjBPVkFjMU9vSWZJVlU0akZkQ2daa3VrVHZNVWRmQjc3R0t2b3hERDI1bEd0ZW5ZSnprOXBjRmNzSnJ2c2hDRXA5V0RKVURkbHJzM05XNmZfVV9aX2hrMS03T2t4NjNoZ3NaZWJPQlVqMmFhUTJPNDFrUXNaMTJGZnFQenc?oc=5",
-        "summary": "Couteau, spectacle, pull ou bougie : j'ai testé pour vous, trouver des idées de cadeaux de Noël grâce à l'IA Le Figaro",
-        "date": "Sat, 19 Dec 2026 10:35:20 GMT",
+        "title": "«À la fois génial, excitant et carrément effrayant» : à 20 ans, il reconstitue grâce à l’IA des documents déchiquetés de l’affaire Epstein - Le Figaro",
+        "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPZERGeklDRXVVSnE2cExOcDU1T0N1cEtKcm9YQl9NanlydEF6R1dCWWZ4Y1ZwSTNPM3NQN2ZuRmhFQ3lJMnI5THBNQlYwVDRwMjBmMU5sRHNnSTZUdWFlSElWVG9jNmkxZTRTZjdKS1lqTkZlNzZNOExhbXJPNTM2dHVRZkF1ZGtudXo2RzRqS040V0xFOFJZbmdvWld6bmM5NmhlNTJMOXpmSFJLV3FEWUxwMmU0a2tVVnN2d1pnMl9SckRUQjh3VHFOOG1zTUxBclhsWU5WeVlGMlFOZ2c3cjZxSHZOdGJnV3VuV2RnalZ2V0ZzMS1NWWJyZEo3alAySWhJZ2J4VzFWYlk?oc=5",
+        "summary": "«À la fois génial, excitant et carrément effrayant» : à 20 ans, il reconstitue grâce à l’IA des documents déchiquetés de l’affaire Epstein Le Figaro",
+        "date": "Sun, 20 Dec 2026 10:38:39 GMT",
         "source": "news.google.com",
-        "ts": 1797676520000
+        "ts": 1797763119000
       },
       {
-        "title": "A l’approche de Noël, gare aux fausses pubs de jouets générées par IA - 20 Minutes",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVkg0RV9YQlNrbFBJQ25WU0hwVVk2RktjeHBQNkV2UEYtZ2Rxa0JtZkFiOXVpV05yU01BYk5mVmU2bTFVZWk2cGY1QVRsSnk0NkRtUFktS1cyX1BLbUR6V0FaU3d6d2d6aGthZzMtU3JlWHJ1MFpENEUzSVc5TzExN2NRVGpTSjNRdW8zSloxOWhRampwRmdUU0lCbVpfdU45SGRlS09tT3RlVHo3NVp4dnBXNWcxU0ZTejVHaW5GN25XTGcwckMxOFdVRnlTalRKUGc?oc=5",
-        "summary": "A l’approche de Noël, gare aux fausses pubs de jouets générées par IA 20 Minutes",
-        "date": "Sat, 19 Dec 2026 10:32:00 GMT",
+        "title": "Mathématiques et IA : que reste-t-il à démontrer ? - Unidivers",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB3SVlibml3NWJVNDA1MGdIc08yUnJORmFLSEVTUmZmUG1RX2FXX2xMR1NXVEJDQ2d1MnY2bjVUSnZESmVZZDY3ZDJWYzlJeHduLUIzSndTMkVGQVVDeGFaMG9tWjFiZXJ2NWF2eDVja3A3QQ?oc=5",
+        "summary": "Mathématiques et IA : que reste-t-il à démontrer ? Unidivers",
+        "date": "Sun, 20 Dec 2026 10:33:19 GMT",
         "source": "news.google.com",
-        "ts": 1797676320000
+        "ts": 1797762799000
       },
       {
-        "title": "Lean, qu’est-ce que c’est et pourquoi les IA en ont-elles besoin pour faire des maths ? - Clubic.com",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOY29NblhzNUlTcjZqZ3JoRmJZUkNPUVlEQTY0Q2VydlF0REZWaVlPQmxHMmtNaEUxclVETE1uelJKcTQ3RDhRNjNjaU9rQmxLcmdOcnJiT1JubjQ5ekR0eTRBY3BreUxYWXIzSk9tcjAtYzFYWEpwZjFpaWtrQVBIRXlqT0hVd3RMN29pZ2RTV1UwQzBXbm5GYjd0SGlWNmY5SzJtOF85dlpMVzhnZTNLSHVFVFhQcGI1Tll6ajhNV3pCTG0ybUE?oc=5",
-        "summary": "Lean, qu’est-ce que c’est et pourquoi les IA en ont-elles besoin pour faire des maths ? Clubic.com",
-        "date": "Sat, 19 Dec 2026 10:15:00 GMT",
+        "title": "Sans l’open source, personne ne peut rivaliser avec les États-Unis dans l’IA - Frandroid",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTWJfUjZaT3FaM0RLMUdvNVRrZE0wVl9YMW1sbVFkNXFJUVVHRnRWSlJ0anNJcHJMTEIzR2p6QTc4UGp4dDVwRmttMUVhOE5MaHFPdnF6SHBqUnFqbzZfczhBclIwTkZ5LVliR1hBWXlTMGswVWpaNVVjWEUwTHFMU3hkYWdvTlFtRm85OUFtYVBHMGRKNkZWdFdqVW4tVHdZUV9yOXVZWFFQdWlOaWZnUVlwb2lrZ2l4d29feDlQV0daVnJrQmlralBuNWJBOGtpd3ZZQTd1OFBGeTFKOTcw?oc=5",
+        "summary": "Sans l’open source, personne ne peut rivaliser avec les États-Unis dans l’IA Frandroid",
+        "date": "Sun, 20 Dec 2026 10:15:56 GMT",
         "source": "news.google.com",
-        "ts": 1797675300000
+        "ts": 1797761756000
       },
       {
-        "title": "Zidane-Materazzi : une IA dévoile les mots échangés avant le fameux coup de tête - Corse Matin",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSExZQTgwdjhSaTQ5c0RwSzM4Ylc2OVkwVkZoeDZnUy04cVJ5bG1iekszQnk4VS1GbUE2NmVkUko2a3IxcmUzbU0zbDNaMUZtRUJzX0hCS09DZHh1cFFWaExheDd3T05xTFpWc0p1NmlYTkxVZWZPQVI5Yy0zQ2lmR0k3dWtsbGp1Rm5zNG1oQmU2X0l5YzAyOWxfRUVhbDFmVjUtYUlOMWR4LV9QcnZCb0FQdGZZZHJreWNGM1RyRi1pMkJSU08wVWxpUHZWS2pBSTJNRC1lM05LQQ?oc=5",
-        "summary": "Zidane-Materazzi : une IA dévoile les mots échangés avant le fameux coup de tête Corse Matin",
-        "date": "Sat, 19 Dec 2026 10:09:44 GMT",
+        "title": "Il utilise ChatGPT pour escroquer l’assurance : sa fausse tache de vin sur la moquette le place sur la liste rouge des fraudeurs - Ouest-France",
+        "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNaHJMbUs1clVJVGFTR1lTRE94YVJfb2l3aXVYTVAwdHpqdFVzcWNyQWl6bm1fU3lKOFk5aFJnTlNPVnVWQnZ2bGNhQUZQZVlBWmRHUEtvRDFYa3BheGpBVXFuWFhyWTZVMXpFa0NLWlMtVXE5cG5uUzc2T29kN3FVNTBpYVJWaE5iSmVQQ01jSmM5d2lSRHZxRGlYZHROcElUSjFQZm1XTnRQRDhSa2RvR0tNcHlDVDVxT1VtRmdTTGpLNlpLRUY2TWtJYUlTbWNSQ1dWTkdtbHFQVkZQYlcwdHdza1Q4S29kVm1iZWkwODNFaDliOXlLUGtWMzE1dUJ4MFRxU0hfYW5HV1d0UmFiTjI1TXFnZ0ZnU1E5TGlPNzRqQnNuQmhsUGNZa1YzWEk5bHdN?oc=5",
+        "summary": "Il utilise ChatGPT pour escroquer l’assurance : sa fausse tache de vin sur la moquette le place sur la liste rouge des fraudeurs Ouest-France",
+        "date": "Sun, 20 Dec 2026 10:02:03 GMT",
         "source": "news.google.com",
-        "ts": 1797674984000
+        "ts": 1797760923000
       },
       {
-        "title": "Apple et Google veulent rendre l’IA locale beaucoup plus efficace sur Mac - iPhoneSoft",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSkt2dnplNGEyZFMtaHNLcnUyMEtMMjBIbV9kWnFTR1pOS2R5b0dVajQtSnFQTXY4N29BdDhvUEpISlB1NjR2clREUEFyTkExZXViQy1uSllsczZjb0xqUEF3Y2phazd1NWtnajNhaktpd2NVS1NNSWZsRUxaaTQzS01DYWdzZlZGb2p5LWxYd2wwU3M?oc=5",
-        "summary": "Apple et Google veulent rendre l’IA locale beaucoup plus efficace sur Mac iPhoneSoft",
-        "date": "Sat, 19 Dec 2026 10:05:37 GMT",
+        "title": "Cette nouvelle fonctionnalité ChatGPT vous aide à monter un meuble, dépanner un appareil ou réussir une recette de cuisine - Journal du Geek",
+        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPbXNCXzRTaTBVa0lKQXo5Q0I4WC1ia2F3VURvcWRmdzRxWmpiUV9iODREeU00cDlqbF9ILWQzaDQtMGFEcGlvaWpvYkpjNmItSjgyZjdBak5LZ0FsVGNlcmp4YTMxUHk0U0pIM05yMWxwRlhEXzRteG1ON1lCdHFjWEJYd2RraXRjWGM3aDlKRlJBTE9Ta2p2RUFLN3hzR3hjREF2Qlh2cExMYUNyUGNlc1BwSmJ2cS1HcEdPUzk4b2o0NnBRZlpUMjhJU0pMR3RuWDc5czJ0cHZZNTFMNjJVWlhOcS1EeWJVLXNPLWxOZy1uVWxpV1E?oc=5",
+        "summary": "Cette nouvelle fonctionnalité ChatGPT vous aide à monter un meuble, dépanner un appareil ou réussir une recette de cuisine Journal du Geek",
+        "date": "Sun, 20 Dec 2026 10:01:37 GMT",
         "source": "news.google.com",
-        "ts": 1797674737000
+        "ts": 1797760897000
       },
       {
-        "title": "Waziers : comment les communicants s’adaptent aux bouleversements de l’IA - L'Observateur.fr",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBQVW5Xd1JyTjNoakdFdXlTS204LWVobEdET3ZSNWhsQXMzWGRZQXhPSnp5c0JIVldQbUgwWEVGYTJPQzNieGdkQWpVTGIwbEc1QWRVT1EzNVJsbXB4WEt6cmZuWG9mT2lmQ3RoYw?oc=5",
-        "summary": "Waziers : comment les communicants s’adaptent aux bouleversements de l’IA L'Observateur.fr",
-        "date": "Sat, 19 Dec 2026 10:00:00 GMT",
+        "title": "Micron-STMicroelectronics : dans ce match à enjeu planétaire, un seul de ces grands fabricants de puces doit être acheté en Bourse, l’autre est à vendre - Investir Les Echos",
+        "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNNjRrNjNUN2xzUUtIVkdWUDFxLVpHWXI5QVBlU2JLSW1GY1NhVXFjQjVJX0xyQmFfN3VDMTNaUnJ5NTJZWlFSS0xNeXRyeXBvcFVVOUl3QUdyQUpzZlhqNjBWZ3dITGx4RndzZVdqWnpOc1BKMWotbjVzb1VmaUtodWttWU5zZ3M1YjZBM2tmWkFxVFVMZDNDUGN4UG1zZk92UDlqR0NNLUNxeWFwZ1JQVjhFc1JnQzlPWThvTFhYSXBpVGE3cExBSFlGNWJCWndiZ2lTeTVEcC1xaUtBWHVyMjhubFQtS0pNdHp5VzFTS2xGQkMwWlJ3cDBEeV9xc0YtMFhGQjV1ZFRUTzhoLVZpcmF2dmUtRHU3UFhQWnZNdl92MHFGZGJWUVJDY2hpYnRrNGE2WWpvUnFfLXl2YWdFc1Zn?oc=5",
+        "summary": "Micron-STMicroelectronics : dans ce match à enjeu planétaire, un seul de ces grands fabricants de puces doit être acheté en Bourse, l’autre est à vendre Investir Les Echos",
+        "date": "Sun, 20 Dec 2026 10:01:02 GMT",
         "source": "news.google.com",
-        "ts": 1797674400000
+        "ts": 1797760862000
       }
     ]
   }
