@@ -1,206 +1,206 @@
 {
-  "generated": "2026-12-28T14:08:17.176Z",
-  "dateLabel": "lundi 28 décembre 2026",
+  "generated": "2026-12-29T13:28:09.109Z",
+  "dateLabel": "mardi 29 décembre 2026",
   "demo": false,
   "categories": {
     "sciences": [
       {
-        "title": "La génétique démontre que certaines races de chiens sont apparues dès le Moyen Âge",
-        "url": "https://www.sciencesetavenir.fr/archeo-paleo/levrier-teckel-pointer-comment-l-adn-permet-de-reecrire-l-histoire-des-races-canines_197230?xtor=RSS-4",
-        "summary": "Des analyses ADN sur des chiens anciens révèlent que l’apparition de races génétiquement distinctes est plus précoce qu’on ne le croyait.",
-        "date": "Mon, 28 Dec 2026 14:02:02 +0000",
+        "title": "En Norvège, une usine sous-marine dessale l'eau de mer grâce à la pression des grands fonds",
+        "url": "https://www.sciencesetavenir.fr/nature-environnement/dessalement-une-usine-a-500-metres-sous-la-mer_196577?xtor=RSS-15",
+        "summary": "Pour produire de l’eau douce avec moins d’énergie, une entreprise norvégienne a plongé une usine de dessalement à 500 mètres sous le niveau de la mer, afin de profiter de la pression naturelle.",
+        "date": "Wed, 30 Dec 2026 08:00:00 +0000",
         "source": "sciencesetavenir.fr",
-        "ts": 1798466522000
+        "ts": 1798617600000
       },
       {
-        "title": "La Nasa a envoyé un télescope en ballon équipé d’une pièce du James-Webb au-dessus de l’Antarctique pour explorer des mondes où la nuit ne tombe jamais",
-        "url": "https://www.futura-sciences.com/sciences/actualites/exoplanete-nasa-envoye-telescope-ballon-equipe-piece-james-webb-dessus-antarctique-explorer-mondes-nuit-ne-tombe-jamais-140122/#xtor%3DRSS-8",
-        "summary": "La Nasa s'apprête à faire voler un télescope infrarouge à 40 kilomètres d'altitude au-dessus de l'Antarctique. Baptisé Excite, il devrait permettre d'étudier des mondes géants et brûlants, tout en complétant les observations du James-Webb.",
-        "date": "Mon, 28 Dec 2026 14:31:08 +0100",
-        "source": "futura-sciences.com",
-        "ts": 1798464668000
-      },
-      {
-        "title": "Faire le plein sans passer à la station-service : le pari de ce réservoir mobile VEVOR",
-        "url": "https://www.futura-sciences.com/conso/bons-plans/guides-tech-faire-plein-passer-station-service-pari-ce-reservoir-mobile-vevor-12232/#xtor%3DRSS-8",
-        "summary": "Pourquoi courir à la station-service chaque fois qu'un équipement motorisé tombe à court de carburant ? Avec son réservoir de 60 litres, sa pompe manuelle et ses roues intégrées, VEVOR propose une véritable station de ravitaillement mobile qui simplifie la vie des bricoleurs, des jardiniers et...",
-        "date": "Mon, 28 Dec 2026 14:00:00 +0100",
-        "source": "futura-sciences.com",
-        "ts": 1798462800000
-      },
-      {
-        "title": "Chauffer une pièce sans assécher l'air ni subir de bruit : ce radiateur à bain d'huile de 2 300 W mise sur 11 éléments et une minuterie",
-        "url": "https://www.futura-sciences.com/conso/bons-plans/guides-chauffage-ventilation-chauffer-piece-assecher-air-ni-subir-bruit-ce-radiateur-bain-huile-2-300-w-mise-11-elements-minuterie-12230/#xtor%3DRSS-8",
-        "summary": "Lorsque les températures chutent, les chauffages soufflants d'appoint dépannent vite, mais leur bruit constant et la sensation d'air sec finissent souvent par gêner dans une chambre ou un bureau.",
-        "date": "Mon, 28 Dec 2026 13:30:04 +0100",
-        "source": "futura-sciences.com",
-        "ts": 1798461004000
-      },
-      {
-        "title": "Sur l'ISS, une troisième sortie dans l'espace sera nécessaire pour réparer le système de refroidissement",
-        "url": "https://www.sciencesetavenir.fr/espace/panne-sur-l-iss-sortie-spatiale-de-deux-astronautes-pour-une-reparation_197228?xtor=RSS-9",
-        "summary": "Privée de l'un de ses deux circuits de refroidissement, la Station spatiale internationale (ISS) a dû éteindre ses équipements non essentiels. Deux astronautes viennent de passer plus de six heures dans le vide spatial pour remplacer la pompe en panne. Il faudra pourtant ressortir.",
-        "date": "Mon, 28 Dec 2026 12:07:23 +0000",
+        "title": "Vénus aurait finalement connu une plus courte période d'habitabilité",
+        "url": "https://www.sciencesetavenir.fr/espace/systeme-solaire/venus-aurait-finalement-connu-une-courte-periode-d-habitabilite_197054?xtor=RSS-9",
+        "summary": "Vénus s'est transformée en un environnement étouffant plus rapidement par rapport à ce qui a été prédit jusqu'à présent. Des simulations américaines récentes montrent en effet le rôle conjoint exercé par son climat et sa rotation propre. Une plongée inédite dans une période restreinte durant laquel…",
+        "date": "Tue, 29 Dec 2026 13:27:04 +0000",
         "source": "sciencesetavenir.fr",
-        "ts": 1798459643000
+        "ts": 1798550824000
       },
       {
-        "title": "Pour naviguer sans GPS, le MIT a testé en vol un diamant qui lit l’empreinte magnétique des roches",
-        "url": "https://www.futura-sciences.com/tech/actualites/guerre-futur-naviguer-gps-mit-teste-vol-diamant-lit-empreinte-magnetique-roches-140525/#xtor%3DRSS-8",
-        "summary": "Face au brouillage et au leurrage des signaux GPS, des chercheurs du MIT développent une solution étonnante : un capteur quantique à base de diamant, capable de se repérer grâce au champ magnétique terrestre. Une technologie qui pourrait équiper des avions, des drones et même les...",
-        "date": "Mon, 28 Dec 2026 12:33:46 +0100",
+        "title": "Avec ce chauffage de stationnement VEVOR, votre smartphone devient un thermostat",
+        "url": "https://www.futura-sciences.com/conso/bons-plans/guides-chauffage-ventilation-ce-chauffage-stationnement-vevor-votre-smartphone-devient-thermostat-12236/#xtor%3DRSS-8",
+        "summary": "Les longues pauses sur la route n’ont pas à se transformer en expéditions polaires ! Avec sa puissance annoncée de 8 kW, sa consommation maîtrisée de gazole et son pilotage via Bluetooth, le chauffage de stationnement diesel VEVOR permet de réchauffer son véhicule sans solliciter le moteur, sous...",
+        "date": "Tue, 29 Dec 2026 14:00:00 +0100",
         "source": "futura-sciences.com",
-        "ts": 1798457626000
+        "ts": 1798549200000
+      },
+      {
+        "title": "Foie gras, saumon fumé, huîtres… Avant le réveillon, découvrez comment être prévenu dès qu’un produit est rappelé",
+        "url": "https://www.futura-sciences.com/sante/actualites/alimentation-foie-gras-saumon-fume-huitres-avant-reveillon-decouvrez-etre-prevenu-quun-produit-rappele-140571/#xtor%3DRSS-8",
+        "summary": "Repas festifs et grandes tablées, les fêtes de fin d'année sont souvent synonymes de courses alimentaires plus importantes. Mais comment savoir si les produits achetés et que l'on s'apprête à consommer font l’objet d’un rappel sanitaire ? Selon une enquête Ifop pour l'association foodwatch, 56 %...",
+        "date": "Tue, 29 Dec 2026 13:03:50 +0100",
+        "source": "futura-sciences.com",
+        "ts": 1798545830000
+      },
+      {
+        "title": "Animaux sauvages, coraux, ivoire : les trafics explosent, selon les douanes françaises",
+        "url": "https://www.sciencesetavenir.fr/nature-environnement/animaux-sauvages-coraux-ivoire-des-trafics-en-expansion-selon-les-douanes-francaises_197237?xtor=RSS-15",
+        "summary": "Oiseaux parleurs, petits reptiles, chair de mollusques rares,...60.000 spécimens et produits issus d'animaux et de plantes sauvages ont été saisis au cours de l'opération internationale THUNDER. En France, 1207 spécimens ont été saisis.",
+        "date": "Tue, 29 Dec 2026 10:58:31 +0000",
+        "source": "sciencesetavenir.fr",
+        "ts": 1798541911000
+      },
+      {
+        "title": "Drépanocytose : « A quoi bon dépister chaque enfant si l’on ne garantit pas ensuite à chacun, où qu’il vive, une prise en charge complète ? »",
+        "url": "https://www.lemonde.fr/sciences/article/2026/12/29/drepanocytose-a-quoi-bon-depister-chaque-enfant-si-l-on-ne-garantit-pas-ensuite-a-chacun-ou-qu-il-vive-une-prise-en-charge-complete_6826235_1650684.html",
+        "summary": "En France, les patients ne bénéficient pas tous du même accès à un centre de référence ou à l’innovation, déplorent, dans une tribune au « Monde », des responsables d’associations, des professionnels de santé et des parlementaires. Ils appellent le gouvernement à inscrire à l’ordre du jour de l’Ass…",
+        "date": "Tue, 29 Dec 2026 11:30:15 +0100",
+        "source": "lemonde.fr",
+        "ts": 1798540215000
       }
     ],
     "tech": [
       {
-        "title": "« Je ne vous pensais pas si occupés » : OpenAI remet encore les compteurs de Codex à zéro, et ses serveurs commencent à le sentir",
-        "url": "https://www.numerama.com/tech/2408881-je-ne-vous-pensais-pas-si-occupes-openai-remet-encore-les-compteurs-de-codex-a-zero-et-ses-serveurs-commencent-a-le-sentir.html",
-        "summary": "OpenAI a rechargé les quotas d'utilisation de Codex pour la troisième fois en trois jours. Un cadeau de Noël apprécié des développeurs, mais dont la date de fin n'a pas été donnée.",
-        "date": "Mon, 28 Dec 2026 14:02:29 +0000",
-        "source": "numerama.com",
-        "ts": 1798466549000
-      },
-      {
-        "title": "Voici le meilleur répéteur wifi à prix abordable de notre comparatif",
-        "url": "https://www.lesnumeriques.com/repeteurs-wi-fi/voici-le-meilleur-repeteur-wifi-a-prix-abordable-de-notre-comparatif-n270097.html",
-        "summary": "Le répéteur Wifi Netgear EX6470 s'affiche aujourd'hui à 46,99 € chez Amazon, Fnac.com, Boulanger.com et Darty.com. C'est actuellement le meilleur répéteur wifi à prix abordable de notre comparatif, selon les 40 modèles testés dans notre laboratoire.",
-        "date": "2026-12-28T15:00:37+01:00",
+        "title": "Ses baisers empêchaient les caries : un dentifrice aux bactéries inactivées en est né",
+        "url": "https://www.lesnumeriques.com/divers-sante/elle-protegeait-son-compagnon-des-caries-grace-a-ses-baisers-elle-a-alors-inspire-un-dentifrice-contenant-des-bacteries-mortes-qui-promet-d-en-faire-autant-422-n270093.html",
+        "summary": "Des dentifrices enrichis d'une bactérie buccale découverte à Valence (Espagne) font leur apparition dans les rayons. Leur promesse : rééquilibrer la flore de la bouche plutôt que de la décaper.",
+        "date": "2026-12-29T14:23:47+01:00",
         "source": "lesnumeriques.com",
-        "ts": 1798466437000
+        "ts": 1798550627000
       },
       {
-        "title": "PC avec 8 Go de RAM : Windows 11 leur offre une seconde jeunesse",
-        "url": "https://www.lesnumeriques.com/ordinateur-portable/pc-avec-8-go-de-ram-windows-11-leur-offre-une-seconde-jeunesse-na269813.html",
-        "summary": "Plus réactif, plus économe en mémoire et bien plus à l’aise quand on jongle entre les applis : depuis sa mise à jour de fin octobre, Windows 11 change la donne sur les PC équipés de 8 Go de RAM. Ce qui s’améliore vraiment au quotidien, pour qui, et comment en profiter : on vous dit tout.",
-        "date": "2026-12-28T15:00:00+01:00",
-        "source": "lesnumeriques.com",
-        "ts": 1798466400000
-      },
-      {
-        "title": "Ariane 6 loupe son ultime créneau de 2026, la fusée Vega C lui vole la vedette avec un tir parfaitement réussi",
-        "url": "https://www.numerama.com/sciences/2408879-ariane-6-loupe-son-ultime-creneau-de-2026-la-fusee-vega-c-lui-vole-la-vedette-avec-un-tir-parfaitement-reussi.html",
-        "summary": "Une fusée Vega C a placé en orbite six satellites radar italiens Nimbus SAR ce lundi 28 décembre 2026, depuis Kourou, avec cinq jours de retard. Elle a dû attendre à cause d'Ariane 6, qui reste bloquée au sol jusqu'en janvier.",
-        "date": "Mon, 28 Dec 2026 13:56:47 +0000",
-        "source": "numerama.com",
-        "ts": 1798466207000
-      },
-      {
-        "title": "Encourager les entreprises à commercialiser les produits issus des sciences, des technologies et des innovations locales. - Vietnam.vn",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNakhueGxudTdpOGZFUzlKcy1keVJBcERDM1kzUk9jZ0N5ZUZvSXV2QUFRdC00UXk5M2N3VjI4dTNCT1dwM005dkZoeHNVOWU2S2l5UnVFNEVSOVIzT1VfZEUyRlc5aHZGWHhHMVFMaEY1S1RqdTZkZnBJMktMS1c3T21pU2lZWVJnTEYzRHcybkRIc1RlS09tR0Y3OHNjcmRTN2hOald5WlVnelFiX3prRXE5WndBWHhDZHI4d3JFbUJMVm8?oc=5",
-        "summary": "Encourager les entreprises à commercialiser les produits issus des sciences, des technologies et des innovations locales. Vietnam.vn",
-        "date": "Mon, 28 Dec 2026 13:47:40 GMT",
+        "title": "L'innovation issue de l'expérience pratique : le moteur du développement chez Khatoco - Vietnam.vn",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWFZhb1RWcExId2puUmtVSEJGMGVtYzlVRTdrTnZhNEdqVjRDUVJTbExLbGUwQWtVbFRhUThTWnNRTFllT1dhaE1iajZfcXg1a1U1ZUxEZjliTnFuYms1S2dLT0IzTFRBZ3lmdjNDS0ZUTzV0WE1RQ0tXdE1BZlk4VUphWExPdw?oc=5",
+        "summary": "L'innovation issue de l'expérience pratique : le moteur du développement chez Khatoco Vietnam.vn",
+        "date": "Tue, 29 Dec 2026 13:15:08 GMT",
         "source": "news.google.com",
-        "ts": 1798465660000
+        "ts": 1798550108000
       },
       {
-        "title": "IA et conseils médicaux : pourquoi ChatGPT, Gemini et Claude cèdent quand un patient conteste leurs avis",
-        "url": "https://www.lesnumeriques.com/intelligence-artificielle/ia-et-conseils-medicaux-pourquoi-chatgpt-gemini-et-claude-cedent-quand-un-patient-conteste-leurs-avis-n270094.html",
-        "summary": "Face à un patient qui insiste sur son refus de se faire soigner, les IA comme ChatGPT, Claude et Gemini abandonnent leurs conseils médicaux fiables, même lors d’une urgence vitale.",
-        "date": "2026-12-28T14:43:00+01:00",
+        "title": "Bon plan : Le smartphone Samsung Galaxy S25 128 Go \"5 étoiles\" à 529,99 €",
+        "url": "https://www.lesnumeriques.com/telephone-portable/bon-plan-le-smartphone-samsung-galaxy-s25-128-go-5-etoiles-a-529-99-n270135.html",
+        "summary": "Actuellement noté 5 étoiles par notre rédaction, le Samsung Galaxy S25 combine un format compact avec une autonomie solide et un écran très lumineux. Son prix tombe à 529,99 € chez Boulanger.com, soit une baisse d'environ 10 % qui permet d'économiser 58,30 €.",
+        "date": "2026-12-29T14:14:10+01:00",
         "source": "lesnumeriques.com",
-        "ts": 1798465380000
+        "ts": 1798550050000
+      },
+      {
+        "title": "Faire de la science et de la technologie, de l'innovation et de la transformation numérique le moteur du développement. - Vietnam.vn",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZ3RUUVVCRUR5VWduQnpCbTNWaTBCeXJ6SWhDQ2pRSUtCcXM2dThuNGNYQ0pYVnZwdlBDY1ZGOW1FT0xQYmFaUlBKUmxTLXkwVHBZMzl0QjNjNmU2Q2tHd1c1V2Q5aG1CcUprZ0tGOVdSbUs3ZzhJc0c4VGNLb0ZwYTZoQWRjNEFxamFQYzg3X2lIbExId283ZS1sME9VNnFN?oc=5",
+        "summary": "Faire de la science et de la technologie, de l'innovation et de la transformation numérique le moteur du développement. Vietnam.vn",
+        "date": "Tue, 29 Dec 2026 13:12:17 GMT",
+        "source": "news.google.com",
+        "ts": 1798549937000
+      },
+      {
+        "title": "Pourquoi La Nasa a baladé une fusée décapitée jusqu’à son pas de tir",
+        "url": "https://www.numerama.com/sciences/2409281-pourquoi-la-nasa-a-balade-une-fusee-decapitee-jusqua-son-pas-de-tir.html",
+        "summary": "La Nasa a conduit ce lundi 28 décembre une version partielle de la fusée d'Artémis III jusqu'à son pas de tir, en Floride. Le test de remplissage prévu le 6 janvier doit montrer si les fuites d'hydrogène des deux missions précédentes sont réglées.",
+        "date": "Tue, 29 Dec 2026 13:00:13 +0000",
+        "source": "numerama.com",
+        "ts": 1798549213000
+      },
+      {
+        "title": "7e Conférence du Comité du Parti des universités et des établissements d'enseignement supérieur de Hanoï : L'excellence de l'Université de technologie de Hanoï en matière d'innovation et de gouvernance universitaire - Vietnam.vn",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQRDE5ZTBlOUk1bDRtZF9ackc0MjhpdnFvWG93SmxKdG55QUhmNkJMS0pZWmFxRUlwdThpRFMxYi1RZ3NPMjdPbzZ4SXhUdUpYdnl2cy1rSFlaNnVXN25rUW1WRHg3YlBuYllKSkpUYzQ4bkIzMFVJb0tKcDNuLTlQVUFYUENnckR4UE5yU1c3Y3RBclpiRi12emV5NGt6N29kSER3N2Nka3o4N0tIZWRnT3JsUVFBMll1OHRMMlh1YVc4RFFNV2hUSnpSUzg2Ti03eFMyNVNKWHFJRU1Pcld2Mlo5bnZzcU41VWlJ?oc=5",
+        "summary": "7e Conférence du Comité du Parti des universités et des établissements d'enseignement supérieur de Hanoï : L'excellence de l'Université de technologie de Hanoï en matière d'innovation et de gouvernance universitaire Vietnam.vn",
+        "date": "Tue, 29 Dec 2026 12:50:42 GMT",
+        "source": "news.google.com",
+        "ts": 1798548642000
       }
     ],
     "politique": [
       {
-        "title": "\"J'en tremble encore\" : ces habitants de La Havane racontent les frappes américaines à Cuba",
-        "url": "https://www.franceinfo.fr/monde/cuba/temoignages-j-en-tremble-encore-ces-habitants-de-la-havane-racontent-les-frappes-americaines_8347124.html#xtor=RSS-3-[lestitres]",
-        "summary": "Les Etats-Unis ont annoncé lundi avoir frappé ciblé une installation militaire dans la capitale cubaine. Sur place, le calme est rapidement revenu après des signes de panique.",
-        "date": "Mon, 28 Dec 2026 14:51:07 +0100",
+        "title": "Manuel Cuesta Morua, une figure de la dissidence cubaine, emprisonné après l'attaque américaine",
+        "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/manuel-cuesta-morua-une-figure-de-la-dissidence-cubaine-emprisonne-apres-l-attaque-americaine_8348576.html#xtor=RSS-3-[lestitres]",
+        "summary": "Cet homme de 63 ans a été interpellé par des agents de la sécurité d'État à son domicile, a dénoncé mardi l'organisation qu'il préside.",
+        "date": "Tue, 29 Dec 2026 14:26:35 +0100",
         "source": "francetvinfo.fr",
-        "ts": 1798465867000
+        "ts": 1798550795000
       },
       {
-        "title": "Au Bangladesh, la tentative de retour avortée de Sheikh Hasina, ancienne première ministre",
-        "url": "https://www.lemonde.fr/international/article/2026/12/28/au-bangladesh-la-tentative-de-retour-avortee-de-sheikh-hasina-ancienne-premiere-ministre_6826059_3210.html",
-        "summary": "L’ex-première ministre bangladaise a déclaré lundi 28 décembre que les autorités de Dacca lui avaient refusé l’entrée dans son pays, où elle entendait retourner malgré sa condamnation à mort et la menace d’une arrestation immédiate à son arrivée.",
-        "date": "Mon, 28 Dec 2026 14:45:03 +0100",
+        "title": "En images : En soutien à Cuba, des milliers de manifestants se sont rassemblés dans les grandes villes du monde entier",
+        "url": "https://www.lemonde.fr/flux-video-immersif/video/2026/12/29/en-images-en-soutien-a-cuba-des-milliers-de-manifestants-se-sont-rassembles-dans-les-grandes-villes-du-monde-entier_6826253_6717263.html",
+        "summary": "Hier soir, à Paris, des centaines de manifestants étaient présents place de la République pour dénoncer les frappes américaines contre Cuba menées le 28 décembre.",
+        "date": "Tue, 29 Dec 2026 14:22:53 +0100",
         "source": "lemonde.fr",
-        "ts": 1798465503000
+        "ts": 1798550573000
       },
       {
-        "title": "Frappes américaines sur La Havane : l'ambassade américaine à Cuba demande à tous ses ressortissants de se \"mettre à l'abri\"",
-        "url": "https://www.franceinfo.fr/monde/cuba/les-etats-unis-ont-lance-une-frappe-de-precision-contre-cuba-annonce-donald-trump_8346746.html#xtor=RSS-3-[lestitres]",
-        "summary": "Alors que les Etats-Unis ont lancé une série de frappes sur la capitale cubaine, lundi matin, et promettent \"une attaque beaucoup plus puissante et grave\" en cas de réplique, les autorités cubaines ont appelé à manifester devant l'ambassade des Etats-Unis à La Havane.",
-        "date": "Mon, 28 Dec 2026 14:42:15 +0100",
+        "title": "Les avocats du Canon Français déposent plainte contre X après les \"événements\" survenus lors du \"banquet basque\" à Biarritz",
+        "url": "https://www.franceinfo.fr/societe/le-canon-francais/les-avocats-du-canon-francais-deposent-plainte-contre-x-apres-les-evenements-survenus-lors-du-banquet-basque-a-biarritz_8348591.html#xtor=RSS-3-[lestitres]",
+        "summary": "Des formations de gauche avaient appelé à plusieurs mobilisations lors de la venue du Canon Français à Biarritz. Douze personnes avaient été blessées après des débordements. Les avocats de l'entreprise annoncent mardi déposer plainte.",
+        "date": "Tue, 29 Dec 2026 14:19:26 +0100",
         "source": "francetvinfo.fr",
-        "ts": 1798465335000
+        "ts": 1798550366000
       },
       {
-        "title": "Bombardements des Etats-Unis à Cuba : les images vérifiées",
-        "url": "https://www.lemonde.fr/international/video/2026/12/28/bombardements-des-etats-unis-a-cuba-les-images-verifiees_6826058_3210.html",
-        "summary": "Les Etats-Unis ont lancé une frappe « de précision » contre une installation militaire à Cuba, a annoncé lundi Donald Trump. « Le Monde » a authentifié plusieurs images de cette attaque.",
-        "date": "Mon, 28 Dec 2026 14:20:18 +0100",
-        "source": "lemonde.fr",
-        "ts": 1798464018000
-      },
-      {
-        "title": "Après l'incendie à l'origine des explosions à Beyrouth, l'armée libanaise enquête sur les causes",
-        "url": "https://www.franceinfo.fr/monde/proche-orient/liban/apres-l-incendie-a-l-origine-des-explosions-a-beyrouth-l-armee-libanaise-enquete-sur-les-causes_8347133.html#xtor=RSS-3-[lestitres]",
-        "summary": "\"Selon des informations préliminaires, un incendie s'est déclaré dans un immeuble du quartier Madi, provoquant plusieurs explosions à l'intérieur du bâtiment\", a détaillé l'armée dans un communiqué.",
-        "date": "Mon, 28 Dec 2026 14:09:40 +0100",
+        "title": "Troisième sortie dans l'espace en une semaine pour deux astronautes de la Station spatiale internationale, afin d'achever une réparation",
+        "url": "https://www.franceinfo.fr/sciences/espace/troisieme-sortie-pour-deux-astronautes-de-la-station-spatiale-internationale-afin-d-achever-une-reparation_8348570.html#xtor=RSS-3-[lestitres]",
+        "summary": "L'Américain Anil Menon et le Canadien Joshua Kutryk étaient déjà sortis dans l'espace le 24 décembre, puis le 27, pour réparer un système de refroidissement défectueux.",
+        "date": "Tue, 29 Dec 2026 13:46:46 +0100",
         "source": "francetvinfo.fr",
-        "ts": 1798463380000
+        "ts": 1798548406000
       },
       {
-        "title": "Une installation militaire et un chantier naval visés par des chasseurs F-35… Ce que l'on sait des frappes américaines menées sur Cuba",
-        "url": "https://www.franceinfo.fr/monde/cuba/une-installation-militaire-et-un-chantier-naval-vises-par-des-chasseurs-f-35-ce-que-l-on-sait-des-frappes-americaines-menees-sur-cuba_8346770.html#xtor=RSS-3-[lestitres]",
-        "summary": "Le président cubain, Miguel Diaz-Canel, a dénoncé, lundi, quelques heures après les frappes, une attaque \"lâche\" et a averti que ses forces armées se tenaient \"prêtes à repousser toute agression\".",
-        "date": "Mon, 28 Dec 2026 14:04:20 +0100",
+        "title": "\"Des heures et des heures sans la clim, sans les toilettes\" : des passagers bloqués toute la nuit dans un TGV",
+        "url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/des-heures-et-des-heures-sans-la-clim-sans-les-toilettes-des-passagers-bloques-toute-la-nuit-dans-un-tgv_8348561.html#xtor=RSS-3-[lestitres]",
+        "summary": "Ce mardi 29 décembre, les trains vers le sud-est affichent jusqu'à trois heures de retard. Des passagers ont passé la nuit entière dans un TGV sans chauffage ni toilettes. Parti lundi à 18 heures de Paris, le train est arrivé à Toulon à 6 heures du matin.",
+        "date": "Tue, 29 Dec 2026 13:46:22 +0100",
         "source": "francetvinfo.fr",
-        "ts": 1798463060000
+        "ts": 1798548382000
+      },
+      {
+        "title": "La série \"Harry Potter à l'école des sorciers\" bat tous les records d'audience sur HBO Max",
+        "url": "https://www.franceinfo.fr/culture/series/la-serie-harry-potter-a-l-ecole-des-sorciers-bat-tous-les-records-d-audience-sur-hbo-max_8348552.html#xtor=RSS-3-[lestitres]",
+        "summary": "Les chiffres de lancement pulvérisent le précédent record détenu par \"House of the Dragon\" depuis 2022.",
+        "date": "Tue, 29 Dec 2026 13:39:52 +0100",
+        "source": "francetvinfo.fr",
+        "ts": 1798547992000
       }
     ],
     "ia": [
       {
-        "title": "Les PME américaines sont de plus en plus nombreuses à adopter l’IA, selon Bank of America Institute - Investir Les Echos",
-        "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQd1FBLThTN29SMjJJdFNKTVVRSktVTVRMcFdEbXdQMlNBQzMzVmVYNFJxMUVYYmtXVDFVME5GNFVoLWV2bFZTUVZPams0b21YTDBNZ3lRYzFvRFduYmtHZF83U2xnMEQzWXRtbllya0dpbDd5ZzREZ0FZWTRQc2oxc1VCRjVmZnZZNlhjUXhLRnl0dU9QWldBNjBkalpDdzFfa0xXaHQzaC00Rjg2R05qaHFjLWZOZ2Z2eV9aMkJtUWEtWk8zUHBCOHhBdFRRQ0NoWWxJeGhaNVdYSHhXbXRXN0Z2REhZVERuZEtRai10QXhDNnowZzBYNVczRWo?oc=5",
-        "summary": "Les PME américaines sont de plus en plus nombreuses à adopter l’IA, selon Bank of America Institute Investir Les Echos",
-        "date": "Mon, 28 Dec 2026 13:43:06 GMT",
-        "source": "news.google.com",
-        "ts": 1798465386000
+        "title": "Tokens IA : comment McKinsey tente de maîtriser ses coûts",
+        "url": "https://www.lemondeinformatique.fr/donnees-ia/tokens-ia-comment-mckinsey-tente-de-maitriser-ses-couts",
+        "summary": "Entre janvier et septembre 2026, la consommation de tokens de McKinsey a été multipliée par 30 environ et les dépenses associées par six, selon le Financial Times. Sans imposer de plafond, le cabinet de conseil revoit ses contrats de licences, répartit les requêtes entre plusieurs fournisseurs et a…",
+        "date": "Tue, 29 Dec 2026 13:24:53 GMT",
+        "source": "lemondeinformatique.fr",
+        "ts": 1798550693000
       },
       {
-        "title": "IA et conseils médicaux : pourquoi ChatGPT, Gemini et Claude cèdent quand un patient conteste leurs avis",
-        "url": "https://www.lesnumeriques.com/intelligence-artificielle/ia-et-conseils-medicaux-pourquoi-chatgpt-gemini-et-claude-cedent-quand-un-patient-conteste-leurs-avis-n270094.html",
-        "summary": "Face à un patient qui insiste sur son refus de se faire soigner, les IA comme ChatGPT, Claude et Gemini abandonnent leurs conseils médicaux fiables, même lors d’une urgence vitale.",
-        "date": "2026-12-28T14:43:00+01:00",
-        "source": "lesnumeriques.com",
-        "ts": 1798465380000
+        "title": "IA : la Corée du Sud poursuit sa coopération africaine avec le Sénégal - La Tribune",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWEZ6S0Q0M0Q1b1JxLS1YWTY5Q2dIVEdVS3FKdlhnZWpOSXNadGlKdE9mbWtoRTd1XzBfajMzMGpMSnVPc3VEVzhMYV80Q2lsNHpvZEM3a0d6bEZvX2g2TllVVFppOUZqb0pUdXJ1dWxhS2hwUEdDT2FraG9HN19VelFhcVcwYnBaeUVyZ1dUR3JfU0ZXUWhoMGJXaEVraktjbDgxREV6aGk0ZEJaNVd1VFRaNWpZanY4WUJWRzhVVzRyQQ?oc=5",
+        "summary": "IA : la Corée du Sud poursuit sa coopération africaine avec le Sénégal La Tribune",
+        "date": "Tue, 29 Dec 2026 13:05:01 GMT",
+        "source": "news.google.com",
+        "ts": 1798549501000
       },
       {
-        "title": "“Ils connaissent la bonne réponse, mais quand les patients insistent, ils reculent” : avec les IA, deux réponses médicales sur trois deviennent dangereuses - Les Numériques",
-        "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPdThfR05xY0lQTEgzaWFjQzRreE56WlRjekZuQUozRU9KdzJEQzhmMlZlZHVDT1pqN1Z0cEptSWk5dXhScWlLc2JzWDVxSnlqQl9qMkEyN3AxYzM1VmxEQTJxNFBmVFAtSzlEMWgxcHd1cTVnd1UzRFlTMWFtRWVRNHh0cUVNQzRmTWdmT1kwc2l5TklFYXRRUjZOM2U2WWFSQ1pGRko3Y3BJdkpuWUZwc2JrWXNoTHlTbm9mcDhpd3phN1J0Y3Bib1FzdFJUaFNVNFExYnhuVUVBbm5iYV9lMlpOWjhZVk9tQXB1bTcta0phbF9uUFhGWkNMMlhTX3M?oc=5",
-        "summary": "“Ils connaissent la bonne réponse, mais quand les patients insistent, ils reculent” : avec les IA, deux réponses médicales sur trois deviennent dangereuses Les Numériques",
-        "date": "Mon, 28 Dec 2026 13:43:00 GMT",
+        "title": "Quand Satya Nadella doute soudain des bénéfices de l’IA… et laisse aux DSI le soin de les mesurer ! - ITforBusiness.fr",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBVdjNobGg3eU9fdVdvQ3lRa3VUTHdmajhnZlk3dnRjdGtrc3ZQdVgzUGM3WURKWS1QVVdkQm1BanN2LWJJdkxFRmg3RE9RcjF1YURkbzNMSU9WcGZLZG9oS3FLdmZfRnd0VFpzbUxpd3ZlaGxHRTBvaw?oc=5",
+        "summary": "Quand Satya Nadella doute soudain des bénéfices de l’IA… et laisse aux DSI le soin de les mesurer ! ITforBusiness.fr",
+        "date": "Tue, 29 Dec 2026 13:03:42 GMT",
         "source": "news.google.com",
-        "ts": 1798465380000
+        "ts": 1798549422000
       },
       {
-        "title": "IA : Le Français Mistral confirme avoir été victime d’une cyberattaque - 20 Minutes",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVXozd0NHeV93WGloZklVSUhEMExKXzhDWHBJc3M2MHJJX0xjSzdWSTVnV3VhQjdKMlo2Y25xcTFKMkJXTjFvU3hIak9NOUE4blYtWEtrX19KUUlyM0g3RmhPYVVoa3dBMUZCUTIzN0dBTnR4X0RqTWVzOE9vYXZNLU11Y21NSDNQNGRvV2JRVktoUVg1ZFBxQ3FGd2ROUjZRZUZwNEZBMDlvSW8?oc=5",
-        "summary": "IA : Le Français Mistral confirme avoir été victime d’une cyberattaque 20 Minutes",
-        "date": "Mon, 28 Dec 2026 13:39:00 GMT",
+        "title": "Hollywood en 2027 : IA, acteurs générés et craintes pour l'emploi - Euronews.com",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUE84TjR4MzBRNFJuOHpIXzBlSnNlaDdWdUttRk1WdzRFTkVRS25GZXFkM3BSOVlQMTNENmtJS09CNHNOS3Z0NXpFcGpWZHdSWnlveXlrQzdGSzQxZGsxTk1wYVRxNkttRUxhTVU5ZlFSaXNIeEdlTlNERkNqN2VUelp0YlhBSVM1VTNuclNZSVl6UnA1WUdoSGFjbmw?oc=5",
+        "summary": "Hollywood en 2027 : IA, acteurs générés et craintes pour l'emploi Euronews.com",
+        "date": "Tue, 29 Dec 2026 12:41:42 GMT",
         "source": "news.google.com",
-        "ts": 1798465140000
+        "ts": 1798548102000
       },
       {
-        "title": "Le phishing prend-il vraiment 92 % de temps en moins avec l’IA ? - Économie Matin",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9WU1A5VmdjSkIyd1NnM3hzMm5qWDc2a0YzS1ZyTm9KbnhZWVBSN2xLVjZuVVAybkw3U0JNczBoWDFmaHZMbUJzTjhqVHBBaWFmdmdrRUpkZzl3QkV6ZjJ5V1U1NEU?oc=5",
-        "summary": "Le phishing prend-il vraiment 92 % de temps en moins avec l’IA ? Économie Matin",
-        "date": "Mon, 28 Dec 2026 13:35:00 GMT",
+        "title": "Cybersécurité : Pékin appelle les entreprises à se protéger face à une vague de piratages menée à l'aide de l' - Boursorama",
+        "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNd3Z5QVpobUc1X2pfS2ZlYmd6ZkR0bVRmQXlLYUp2NERSMkEzdm10QjRsV2VZYV90eTRFQVNOejNMeHRjNVZ0eTlscWJhQWJ1QlJiVGg5WTFmTHphMU5OOF9nY1BjNkhyaFNfU21wblY2WTVFRUpyS0NTYlRfdE5BLTNUYnVQN3FfWWJrenNtR1ZGTFZQUVpZWXZaZElSam1qby1kSkFDc1p1cExLSG5CUHZ6ODBRV0RWQnNqdGI5bmRyeVlqeDZrcE93bHY3SDdTdXZubHJKbFhJTmxLN29IY2Uwc2xRQmlQd2dzRmZ3WUM0OWZGU3JiQ2h3eDVuTElqMEN1SUhUU3BOQWI3OGlMOWNzWW5HMzVkR2RoQVE2dWZfR184MTVTVnlR0gGvAkFVX3lxTE1YcXUzd0U2WFltTXJ4RUtId3VrbEczUFVHejBwNjQ2ODJTSERlYzBMY0dDVDQxM0RiamlWYXpJWU5GZm1nbF9mYUdYZWc2c3czS1l5QnZIQm1TVTZnQjdKTGU1NGF6eFJpMjQ0YWNfSGVFeldibjBiRzNhczlBeGRmeGEwcnc5c0lRZVNWUnFBSzN5T2g5QVlGTGtnX0pGZWJJMmJDb2pRVWJJWk54a2pDU0hObTM4bF9BVVpRZjJRVW51cDhIaHBXZVNkNG9nN2F4RHhNTTQ5VFRhRmFhR3VZTVJfd3ZPemUzQ1lta0xMNUZiMlZmeVdNNnVGOTdBcEx0NEVlUUl1eGo4S0tQZ2hVWmRlQXI5bGlodEVoVXcwSnZTUlUtbjhQUDJUYmlrMA?oc=5",
+        "summary": "Cybersécurité : Pékin appelle les entreprises à se protéger face à une vague de piratages menée à l'aide de l' Boursorama",
+        "date": "Tue, 29 Dec 2026 12:27:35 GMT",
         "source": "news.google.com",
-        "ts": 1798464900000
+        "ts": 1798547255000
       },
       {
-        "title": "Pourquoi l'intelligence artificielle révèle les secrets les plus profonds - www.omnesmag.com",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeHlCNjlOblJmejNncUhyZE5ybUloX0dGdXNMNG9yVzhlUUM0SGJGTWVQYjVCRmkwMFZrbl9zb3lsakl2YmZ3U3ZNX2pKTmFnRGx1U0UxXzFzZVZXZ2Rmak9GN3Q0dm0yM1ljN1NnWHZiZmM3RnBRSHl3a1VHUjFRY2tvNk1sNDlqY3E5RUNUQTNYME10VXRlanNvZmdXUGpGSEFycmRVQ2FhUnFqSWRVeVlCYWc3RTVOYkktY2xpWQ?oc=5",
-        "summary": "Pourquoi l'intelligence artificielle révèle les secrets les plus profonds www.omnesmag.com",
-        "date": "Mon, 28 Dec 2026 13:32:52 GMT",
+        "title": "IA : « En Californie, les bureaux sont remplis de gens qui parlent à leur ordinateur dans des pièces fermées - Les Echos",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNOVNHTi01UFJNWXJjTU9hU1VwUWdPS3VqWlctUlJuZ2s4ZzFhTGJBZzRkdnhhUjAtYmlDeWRWRmpXRGJELXVhOGJVRlNGM1Yzck9qSnFlMVZTSzhjeXEtN2xyelF5Rm9QMU14QnRRVWcxTlFoLW5aYUdjb05GMG5UX1FISDJfTnktQi1OZXJhclN6dDRyU0pDWHhTS3A3OS1PaVAtM2FoelFyUDBYZE9tNGkxckdtdjZPWDBSc3JlQmhGWW8zbVFtQnplS056dXZIa0Z3TmpCQUlOR1gyOUw5VWJoMkQzZXp6cndj?oc=5",
+        "summary": "IA : « En Californie, les bureaux sont remplis de gens qui parlent à leur ordinateur dans des pièces fermées Les Echos",
+        "date": "Tue, 29 Dec 2026 12:25:09 GMT",
         "source": "news.google.com",
-        "ts": 1798464772000
+        "ts": 1798547109000
       }
     ]
   }
